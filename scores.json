@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T10:24:34.919723+00:00",
+  "updated_at": "2026-11-29T18:49:37.732504+00:00",
   "teams": {
     "hockey/nhl/Minnesota Wild": {
       "record": "18-4-6",
@@ -24,9 +24,9 @@
     },
     "hockey/nhl/Washington Capitals": {
       "record": "12-12-0",
-      "match": "at STL",
-      "detail": "FINAL · Nov 28, 6:00 PM CT",
-      "score": "4 – 1",
+      "match": "vs VAN",
+      "detail": "NEXT · Dec 1, 6:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png",
       "live": false,
       "last": {
@@ -46,15 +46,21 @@
     "football/nfl/Minnesota Vikings": {
       "record": "7-3",
       "match": "vs Atlanta Falcons",
-      "detail": "NEXT · Nov 29, 12:00 PM CT",
-      "score": "",
+      "detail": "LIVE · Quarter 2 · 10:36",
+      "score": "14 – 7",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
-      "live": false,
+      "live": true,
       "next": {
-        "match": "vs Atlanta Falcons",
-        "detail": "NEXT · Nov 29, 12:00 PM CT",
+        "match": "vs Carolina Panthers",
+        "detail": "NEXT · Dec 6, 3:25 PM CT",
         "score": "",
         "live": false
+      },
+      "current": {
+        "match": "vs Atlanta Falcons",
+        "detail": "LIVE · Quarter 2 · 10:36",
+        "score": "14 – 7",
+        "live": true
       }
     },
     "baseball/mlb/Minnesota Twins": {
@@ -87,9 +93,9 @@
     },
     "hockey/nhl/Winnipeg Jets": {
       "record": "14-10-4",
-      "match": "at NJD",
-      "detail": "FINAL · Nov 28, 6:00 PM CT",
-      "score": "1 – 2",
+      "match": "vs CHI",
+      "detail": "NEXT · Nov 30, 6:30 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png",
       "live": false,
       "last": {
@@ -129,9 +135,9 @@
     },
     "hockey/nhl/Dallas Stars": {
       "record": "16-8-2",
-      "match": "vs UTA",
-      "detail": "FINAL · Nov 28, 7:00 PM CT",
-      "score": "7 – 4",
+      "match": "at SEA",
+      "detail": "NEXT · Dec 1, 8:40 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png",
       "live": false,
       "last": {
@@ -150,9 +156,9 @@
     },
     "hockey/nhl/Colorado Avalanche": {
       "record": "16-7-3",
-      "match": "vs SJS",
-      "detail": "FINAL · Nov 28, 8:00 PM CT",
-      "score": "6 – 3",
+      "match": "at BOS",
+      "detail": "NEXT · Dec 1, 7:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png",
       "live": false,
       "last": {
@@ -269,9 +275,9 @@
     },
     "soccer/eng.2/Wrexham AFC": {
       "record": "6-7-5",
-      "match": "vs Portsmouth",
-      "detail": "FINAL · Nov 28, 9:00 AM CT",
-      "score": "1 – 0",
+      "match": "at Norwich City",
+      "detail": "NEXT · Dec 5, 9:00 AM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
       "live": false,
       "last": {
@@ -290,9 +296,9 @@
     },
     "hockey/mens-college-hockey/North Dakota Fighting Hawks": {
       "record": "10-4-1",
-      "match": "vs Lindenwood Lions",
-      "detail": "FINAL · Nov 28, 6:07 PM CT",
-      "score": "7 – 0",
+      "match": "at Denver Pioneers",
+      "detail": "NEXT · Dec 4, 8:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/155.png",
       "live": false,
       "last": {
@@ -325,9 +331,9 @@
     },
     "hockey/mens-college-hockey/Minnesota Golden Gophers": {
       "record": null,
-      "match": "at Minnesota State Mavericks",
-      "detail": "FINAL · Nov 28, 6:07 PM CT",
-      "score": "5 – 3",
+      "match": "at Notre Dame Fighting Irish",
+      "detail": "NEXT · Dec 4, 6:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2802.png",
       "live": false,
       "last": {
@@ -346,9 +352,9 @@
     },
     "hockey/mens-college-hockey/Denver Pioneers": {
       "record": null,
-      "match": "at Boston University Terriers",
-      "detail": "FINAL · Nov 28, 5:00 PM CT",
-      "score": "2 – 3",
+      "match": "vs North Dakota Fighting Hawks",
+      "detail": "NEXT · Dec 4, 8:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2172.png",
       "live": false,
       "last": {
@@ -371,14 +377,14 @@
       "detail": "FINAL · Nov 28, 9:00 AM CT",
       "score": "7 – 1",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/134.png",
-      "live": false,
       "last": {
         "match": "vs Colgate Raiders",
         "detail": "FINAL · Nov 28, 9:00 AM CT",
         "score": "7 – 1",
         "live": false,
         "local_date": "2026-11-28"
-      }
+      },
+      "live": false
     },
     "hockey/mens-college-hockey/St. Cloud State Huskies": {
       "record": null,
@@ -386,20 +392,20 @@
       "detail": "FINAL · Nov 28, 6:00 PM CT",
       "score": "2 – 1",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2594.png",
-      "live": false,
       "last": {
         "match": "at Vermont Catamounts",
         "detail": "FINAL · Nov 28, 6:00 PM CT",
         "score": "2 – 1",
         "live": false,
         "local_date": "2026-11-28"
-      }
+      },
+      "live": false
     },
     "hockey/mens-college-hockey/Wisconsin Badgers": {
       "record": null,
       "match": "vs Canisius Golden Griffins",
-      "detail": "FINAL · Nov 28, 6:00 PM CT",
-      "score": "7 – 2",
+      "detail": "NEXT · Nov 29, 5:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png",
       "live": false,
       "last": {
@@ -418,9 +424,9 @@
     },
     "hockey/mens-college-hockey/Michigan Wolverines": {
       "record": null,
-      "match": "vs Ferris State Bulldogs",
-      "detail": "FINAL · Nov 28, 6:00 PM CT",
-      "score": "8 – 3",
+      "match": "at Ohio State Buckeyes",
+      "detail": "NEXT · Dec 3, 7:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
       "live": false,
       "last": {
@@ -439,9 +445,9 @@
     },
     "hockey/mens-college-hockey/Boston University Terriers": {
       "record": null,
-      "match": "vs Denver Pioneers",
-      "detail": "FINAL · Nov 28, 5:00 PM CT",
-      "score": "3 – 2",
+      "match": "at Cornell Big Red",
+      "detail": "NEXT · Dec 4, 6:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/104.png",
       "live": false,
       "last": {
@@ -481,9 +487,9 @@
     },
     "hockey/mens-college-hockey/Bemidji State Beavers": {
       "record": null,
-      "match": "at St. Thomas Tommies",
-      "detail": "FINAL · Nov 28, 6:00 PM CT",
-      "score": "1 – 2",
+      "match": "at Augustana (SD) Vikings",
+      "detail": "NEXT · Dec 4, 7:07 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/132.png",
       "live": false,
       "last": {
