@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T16:33:05.351001+00:00",
+  "updated_at": "2026-12-04T23:30:54.262613+00:00",
   "teams": {
     "hockey/nhl/Minnesota Wild": {
       "record": "20-5-6",
@@ -383,10 +383,10 @@
     "hockey/mens-college-hockey/Michigan Wolverines": {
       "record": null,
       "match": "at Ohio State Buckeyes",
-      "detail": "NEXT · Dec 4, 5:00 PM CT",
-      "score": "",
+      "detail": "LIVE · Period 1 · 7:21",
+      "score": "2 – 1",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
-      "live": false,
+      "live": true,
       "last": {
         "match": "at Ohio State Buckeyes",
         "detail": "FINAL · Dec 3, 7:00 PM CT",
@@ -395,10 +395,16 @@
         "local_date": "2026-12-03"
       },
       "next": {
-        "match": "at Ohio State Buckeyes",
-        "detail": "NEXT · Dec 4, 5:00 PM CT",
+        "match": "vs Wisconsin Badgers",
+        "detail": "NEXT · Dec 4, 7:30 PM CT",
         "score": "",
         "live": false
+      },
+      "current": {
+        "match": "at Ohio State Buckeyes",
+        "detail": "LIVE · Period 1 · 7:21",
+        "score": "2 – 1",
+        "live": true
       }
     },
     "hockey/mens-college-hockey/Boston University Terriers": {
