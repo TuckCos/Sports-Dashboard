@@ -1,31 +1,25 @@
 {
-  "updated_at": "2026-12-06T02:48:25.097853+00:00",
+  "updated_at": "2026-12-06T11:05:41.318722+00:00",
   "teams": {
     "hockey/nhl/Minnesota Wild": {
-      "record": "20-5-6",
+      "record": "21-5-6",
       "match": "vs PHI",
-      "detail": "LIVE · Intermission after 2",
-      "score": "1 – 1",
+      "detail": "FINAL · Dec 5, 7:00 PM CT",
+      "score": "2 – 1",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png",
-      "live": true,
+      "live": false,
       "last": {
-        "match": "at LAK",
-        "detail": "FINAL · Dec 3, 9:00 PM CT",
-        "score": "5 – 3",
+        "match": "vs PHI",
+        "detail": "FINAL · Dec 5, 7:00 PM CT",
+        "score": "2 – 1",
         "live": false,
-        "local_date": "2026-12-03"
+        "local_date": "2026-12-05"
       },
       "next": {
         "match": "vs EDM",
         "detail": "NEXT · Dec 8, 7:00 PM CT",
         "score": "",
         "live": false
-      },
-      "current": {
-        "match": "vs PHI",
-        "detail": "LIVE · Intermission after 2",
-        "score": "1 – 1",
-        "live": true
       }
     },
     "hockey/nhl/Washington Capitals": {
@@ -127,22 +121,22 @@
       }
     },
     "hockey/nhl/Dallas Stars": {
-      "record": "17-9-2",
+      "record": "18-9-2",
       "match": "at VAN",
-      "detail": "NEXT · Dec 5, 9:00 PM CT",
-      "score": "",
+      "detail": "FINAL · Dec 5, 9:00 PM CT",
+      "score": "5 – 2",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png",
       "live": false,
       "last": {
-        "match": "at SEA",
-        "detail": "FINAL · Dec 3, 9:00 PM CT",
-        "score": "3 – 4",
+        "match": "at VAN",
+        "detail": "FINAL · Dec 5, 9:00 PM CT",
+        "score": "5 – 2",
         "live": false,
-        "local_date": "2026-12-03"
+        "local_date": "2026-12-05"
       },
       "next": {
-        "match": "at VAN",
-        "detail": "NEXT · Dec 5, 9:00 PM CT",
+        "match": "vs TOR",
+        "detail": "NEXT · Dec 9, 6:30 PM CT",
         "score": "",
         "live": false
       }
@@ -217,13 +211,6 @@
       "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
       "live": false,
-      "last": {
-        "match": "at Los Angeles Rams",
-        "detail": "FINAL · Dec 3, 7:15 PM CT",
-        "score": "17 – 10",
-        "live": false,
-        "local_date": "2026-12-03"
-      },
       "next": {
         "match": "at Cincinnati Bengals",
         "detail": "NEXT · Dec 13, 12:00 PM CT",
@@ -253,23 +240,24 @@
       "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/nyy.png"
     },
     "basketball/nba/Boston Celtics": {
-      "record": "14-8",
+      "record": "15-8",
       "match": "at Detroit Pistons",
-      "detail": "LIVE · Inning 4 · 3:52",
-      "score": "109 – 98",
+      "detail": "FINAL · Dec 5, 6:30 PM CT",
+      "score": "117 – 103",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-      "live": true,
+      "live": false,
+      "last": {
+        "match": "at Detroit Pistons",
+        "detail": "FINAL · Dec 5, 6:30 PM CT",
+        "score": "117 – 103",
+        "live": false,
+        "local_date": "2026-12-05"
+      },
       "next": {
-        "match": "at Brooklyn Nets",
-        "detail": "NEXT · Dec 13, 2:00 PM CT",
+        "match": "at Atlanta Hawks",
+        "detail": "NEXT · Dec 8, 6:00 PM CT",
         "score": "",
         "live": false
-      },
-      "current": {
-        "match": "at Detroit Pistons",
-        "detail": "LIVE · Inning 4 · 3:52",
-        "score": "109 – 98",
-        "live": true
       }
     },
     "soccer/eng.2/Wrexham AFC": {
@@ -294,30 +282,24 @@
       }
     },
     "hockey/mens-college-hockey/North Dakota Fighting Hawks": {
-      "record": "11-4-1",
+      "record": "11-5-1",
       "match": "at Denver Pioneers",
-      "detail": "LIVE · Period 3 · 17:38",
-      "score": "0 – 1",
+      "detail": "FINAL · Dec 5, 7:00 PM CT",
+      "score": "1 – 2",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/155.png",
-      "live": true,
+      "live": false,
       "last": {
         "match": "at Denver Pioneers",
-        "detail": "FINAL · Dec 4, 8:00 PM CT",
-        "score": "3 – 2",
+        "detail": "FINAL · Dec 5, 7:00 PM CT",
+        "score": "1 – 2",
         "live": false,
-        "local_date": "2026-12-04"
+        "local_date": "2026-12-05"
       },
       "next": {
         "match": "vs Minnesota Duluth Bulldogs",
         "detail": "NEXT · Dec 11, 7:07 PM CT",
         "score": "",
         "live": false
-      },
-      "current": {
-        "match": "at Denver Pioneers",
-        "detail": "LIVE · Period 3 · 17:38",
-        "score": "0 – 1",
-        "live": true
       }
     },
     "hockey/mens-college-hockey/Augustana Vikings Men’s Hockey": {
@@ -365,28 +347,22 @@
     "hockey/mens-college-hockey/Denver Pioneers": {
       "record": null,
       "match": "vs North Dakota Fighting Hawks",
-      "detail": "LIVE · Period 3 · 17:38",
-      "score": "1 – 0",
+      "detail": "FINAL · Dec 5, 7:00 PM CT",
+      "score": "2 – 1",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2172.png",
-      "live": true,
+      "live": false,
       "last": {
         "match": "vs North Dakota Fighting Hawks",
-        "detail": "FINAL · Dec 4, 8:00 PM CT",
-        "score": "2 – 3",
+        "detail": "FINAL · Dec 5, 7:00 PM CT",
+        "score": "2 – 1",
         "live": false,
-        "local_date": "2026-12-04"
+        "local_date": "2026-12-05"
       },
       "next": {
         "match": "at St. Cloud State Huskies",
         "detail": "NEXT · Dec 11, 7:00 PM CT",
         "score": "",
         "live": false
-      },
-      "current": {
-        "match": "vs North Dakota Fighting Hawks",
-        "detail": "LIVE · Period 3 · 17:38",
-        "score": "1 – 0",
-        "live": true
       }
     },
     "hockey/mens-college-hockey/Minnesota Duluth Bulldogs": {
