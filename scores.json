@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T10:06:00.672936+00:00",
+  "updated_at": "2026-12-07T23:49:01.246862+00:00",
   "teams": {
     "hockey/nhl/Minnesota Wild": {
       "record": "21-5-6",
@@ -45,9 +45,9 @@
     },
     "football/nfl/Minnesota Vikings": {
       "record": "9-3",
-      "match": "vs Carolina Panthers",
-      "detail": "FINAL · Dec 6, 3:25 PM CT",
-      "score": "30 – 17",
+      "match": "at New England Patriots",
+      "detail": "NEXT · Dec 10, 7:15 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
       "live": false,
       "last": {
@@ -73,9 +73,9 @@
     },
     "basketball/nba/Minnesota Timberwolves": {
       "record": "18-6",
-      "match": "vs LA Clippers",
-      "detail": "FINAL · Dec 6, 6:00 PM CT",
-      "score": "105 – 104",
+      "match": "at Sacramento Kings",
+      "detail": "NEXT · Dec 10, 9:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
       "live": false,
       "last": {
@@ -94,9 +94,9 @@
     },
     "hockey/nhl/Winnipeg Jets": {
       "record": "14-13-5",
-      "match": "at ANA",
-      "detail": "FINAL · Dec 6, 7:00 PM CT",
-      "score": "3 – 4",
+      "match": "vs PHI",
+      "detail": "NEXT · Dec 8, 6:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png",
       "live": false,
       "last": {
@@ -115,9 +115,9 @@
     },
     "hockey/nhl/Chicago Blackhawks": {
       "record": "12-17-2",
-      "match": "vs EDM",
-      "detail": "FINAL · Dec 6, 6:00 PM CT",
-      "score": "2 – 4",
+      "match": "at PIT",
+      "detail": "NEXT · Dec 8, 6:30 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png",
       "live": false,
       "last": {
@@ -156,31 +156,31 @@
       }
     },
     "hockey/nhl/Colorado Avalanche": {
-      "record": "19-7-3",
+      "record": "20-7-3",
       "match": "at NYI",
-      "detail": "NEXT · Dec 7, 12:00 PM CT",
-      "score": "",
+      "detail": "FINAL · Dec 7, 12:00 PM CT",
+      "score": "2 – 1",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png",
       "live": false,
       "last": {
-        "match": "at NYR",
-        "detail": "FINAL · Dec 5, 6:00 PM CT",
-        "score": "4 – 3",
+        "match": "at NYI",
+        "detail": "FINAL · Dec 7, 12:00 PM CT",
+        "score": "2 – 1",
         "live": false,
-        "local_date": "2026-12-05"
+        "local_date": "2026-12-07"
       },
       "next": {
-        "match": "at NYI",
-        "detail": "NEXT · Dec 7, 12:00 PM CT",
+        "match": "at STL",
+        "detail": "NEXT · Dec 8, 7:00 PM CT",
         "score": "",
         "live": false
       }
     },
     "football/nfl/Green Bay Packers": {
       "record": "7-5",
-      "match": "at New Orleans Saints",
-      "detail": "FINAL · Dec 6, 12:00 PM CT",
-      "score": "33 – 20",
+      "match": "vs Buffalo Bills",
+      "detail": "NEXT · Dec 13, 7:20 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
       "live": false,
       "last": {
@@ -199,9 +199,9 @@
     },
     "football/nfl/Detroit Lions": {
       "record": "9-3",
-      "match": "at Atlanta Falcons",
-      "detail": "FINAL · Dec 6, 12:00 PM CT",
-      "score": "20 – 12",
+      "match": "vs Tennessee Titans",
+      "detail": "NEXT · Dec 13, 12:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
       "live": false,
       "last": {
@@ -220,9 +220,9 @@
     },
     "football/nfl/Chicago Bears": {
       "record": "10-2",
-      "match": "vs Jacksonville Jaguars",
-      "detail": "FINAL · Dec 6, 12:00 PM CT",
-      "score": "27 – 9",
+      "match": "at Miami Dolphins",
+      "detail": "NEXT · Dec 13, 12:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
       "live": false,
       "last": {
@@ -255,9 +255,9 @@
     },
     "football/nfl/Buffalo Bills": {
       "record": "10-2",
-      "match": "at New England Patriots",
-      "detail": "FINAL · Dec 6, 3:25 PM CT",
-      "score": "24 – 26",
+      "match": "at Green Bay Packers",
+      "detail": "NEXT · Dec 13, 7:20 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
       "live": false,
       "last": {
