@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T19:15:28.774601+00:00",
+  "updated_at": "2026-12-07T01:19:19.050012+00:00",
   "teams": {
     "hockey/nhl/Minnesota Wild": {
       "record": "21-5-6",
@@ -44,15 +44,22 @@
       }
     },
     "football/nfl/Minnesota Vikings": {
-      "record": "8-3",
+      "record": "9-3",
       "match": "vs Carolina Panthers",
-      "detail": "NEXT · Dec 6, 3:25 PM CT",
-      "score": "",
+      "detail": "FINAL · Dec 6, 3:25 PM CT",
+      "score": "30 – 17",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
       "live": false,
-      "next": {
+      "last": {
         "match": "vs Carolina Panthers",
-        "detail": "NEXT · Dec 6, 3:25 PM CT",
+        "detail": "FINAL · Dec 6, 3:25 PM CT",
+        "score": "30 – 17",
+        "live": false,
+        "local_date": "2026-12-06"
+      },
+      "next": {
+        "match": "at New England Patriots",
+        "detail": "NEXT · Dec 10, 7:15 PM CT",
         "score": "",
         "live": false
       }
@@ -67,24 +74,30 @@
     "basketball/nba/Minnesota Timberwolves": {
       "record": "17-6",
       "match": "vs LA Clippers",
-      "detail": "NEXT · Dec 6, 6:00 PM CT",
-      "score": "",
+      "detail": "LIVE · Inning 2 · 0.1",
+      "score": "50 – 44",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
-      "live": false,
+      "live": true,
       "next": {
-        "match": "vs LA Clippers",
-        "detail": "NEXT · Dec 6, 6:00 PM CT",
+        "match": "at Sacramento Kings",
+        "detail": "NEXT · Dec 10, 9:00 PM CT",
         "score": "",
         "live": false
+      },
+      "current": {
+        "match": "vs LA Clippers",
+        "detail": "LIVE · Inning 2 · 0.1",
+        "score": "50 – 44",
+        "live": true
       }
     },
     "hockey/nhl/Winnipeg Jets": {
       "record": "14-12-5",
       "match": "at ANA",
-      "detail": "NEXT · Dec 6, 7:00 PM CT",
-      "score": "",
+      "detail": "LIVE · Period 1 · 11:45",
+      "score": "1 – 0",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png",
-      "live": false,
+      "live": true,
       "last": {
         "match": "at VGK",
         "detail": "FINAL · Dec 5, 6:00 PM CT",
@@ -93,19 +106,25 @@
         "local_date": "2026-12-05"
       },
       "next": {
-        "match": "at ANA",
-        "detail": "NEXT · Dec 6, 7:00 PM CT",
+        "match": "vs PHI",
+        "detail": "NEXT · Dec 8, 6:00 PM CT",
         "score": "",
         "live": false
+      },
+      "current": {
+        "match": "at ANA",
+        "detail": "LIVE · Period 1 · 11:45",
+        "score": "1 – 0",
+        "live": true
       }
     },
     "hockey/nhl/Chicago Blackhawks": {
       "record": "12-16-2",
       "match": "vs EDM",
-      "detail": "NEXT · Dec 6, 6:00 PM CT",
-      "score": "",
+      "detail": "LIVE · Period 2 · 12:03",
+      "score": "2 – 2",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png",
-      "live": false,
+      "live": true,
       "last": {
         "match": "at STL",
         "detail": "FINAL · Dec 4, 7:00 PM CT",
@@ -114,10 +133,16 @@
         "local_date": "2026-12-04"
       },
       "next": {
-        "match": "vs EDM",
-        "detail": "NEXT · Dec 6, 6:00 PM CT",
+        "match": "at PIT",
+        "detail": "NEXT · Dec 8, 6:30 PM CT",
         "score": "",
         "live": false
+      },
+      "current": {
+        "match": "vs EDM",
+        "detail": "LIVE · Period 2 · 12:03",
+        "score": "2 – 2",
+        "live": true
       }
     },
     "hockey/nhl/Dallas Stars": {
@@ -163,63 +188,66 @@
       }
     },
     "football/nfl/Green Bay Packers": {
-      "record": "6-5",
+      "record": "7-5",
       "match": "at New Orleans Saints",
-      "detail": "LIVE · Quarter 2 · 2:00",
-      "score": "10 – 7",
+      "detail": "FINAL · Dec 6, 12:00 PM CT",
+      "score": "33 – 20",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-      "live": true,
+      "live": false,
+      "last": {
+        "match": "at New Orleans Saints",
+        "detail": "FINAL · Dec 6, 12:00 PM CT",
+        "score": "33 – 20",
+        "live": false,
+        "local_date": "2026-12-06"
+      },
       "next": {
         "match": "vs Buffalo Bills",
         "detail": "NEXT · Dec 13, 7:20 PM CT",
         "score": "",
         "live": false
-      },
-      "current": {
-        "match": "at New Orleans Saints",
-        "detail": "LIVE · Quarter 2 · 2:00",
-        "score": "10 – 7",
-        "live": true
       }
     },
     "football/nfl/Detroit Lions": {
-      "record": "8-3",
+      "record": "9-3",
       "match": "at Atlanta Falcons",
-      "detail": "LIVE · Quarter 2 · 6:34",
-      "score": "7 – 2",
+      "detail": "FINAL · Dec 6, 12:00 PM CT",
+      "score": "20 – 12",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-      "live": true,
+      "live": false,
+      "last": {
+        "match": "at Atlanta Falcons",
+        "detail": "FINAL · Dec 6, 12:00 PM CT",
+        "score": "20 – 12",
+        "live": false,
+        "local_date": "2026-12-06"
+      },
       "next": {
         "match": "vs Tennessee Titans",
         "detail": "NEXT · Dec 13, 12:00 PM CT",
         "score": "",
         "live": false
-      },
-      "current": {
-        "match": "at Atlanta Falcons",
-        "detail": "LIVE · Quarter 2 · 6:34",
-        "score": "7 – 2",
-        "live": true
       }
     },
     "football/nfl/Chicago Bears": {
-      "record": "9-2",
+      "record": "10-2",
       "match": "vs Jacksonville Jaguars",
-      "detail": "LIVE · Quarter 2 · 4:43",
-      "score": "0 – 9",
+      "detail": "FINAL · Dec 6, 12:00 PM CT",
+      "score": "27 – 9",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-      "live": true,
+      "live": false,
+      "last": {
+        "match": "vs Jacksonville Jaguars",
+        "detail": "FINAL · Dec 6, 12:00 PM CT",
+        "score": "27 – 9",
+        "live": false,
+        "local_date": "2026-12-06"
+      },
       "next": {
         "match": "at Miami Dolphins",
         "detail": "NEXT · Dec 13, 12:00 PM CT",
         "score": "",
         "live": false
-      },
-      "current": {
-        "match": "vs Jacksonville Jaguars",
-        "detail": "LIVE · Quarter 2 · 4:43",
-        "score": "0 – 9",
-        "live": true
       }
     },
     "football/nfl/Kansas City Chiefs": {
@@ -237,15 +265,22 @@
       }
     },
     "football/nfl/Buffalo Bills": {
-      "record": "10-1",
+      "record": "10-2",
       "match": "at New England Patriots",
-      "detail": "NEXT · Dec 6, 3:25 PM CT",
-      "score": "",
+      "detail": "FINAL · Dec 6, 3:25 PM CT",
+      "score": "24 – 26",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
       "live": false,
-      "next": {
+      "last": {
         "match": "at New England Patriots",
-        "detail": "NEXT · Dec 6, 3:25 PM CT",
+        "detail": "FINAL · Dec 6, 3:25 PM CT",
+        "score": "24 – 26",
+        "live": false,
+        "local_date": "2026-12-06"
+      },
+      "next": {
+        "match": "at Green Bay Packers",
+        "detail": "NEXT · Dec 13, 7:20 PM CT",
         "score": "",
         "live": false
       }
