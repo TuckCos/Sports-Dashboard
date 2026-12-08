@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T09:02:33.377108+00:00",
+  "updated_at": "2026-12-08T21:18:15.598645+00:00",
   "teams": {
     "hockey/nhl/Minnesota Wild": {
       "record": "21-5-6",
@@ -24,9 +24,9 @@
     },
     "hockey/nhl/Washington Capitals": {
       "record": "15-13-0",
-      "match": "at VAN",
-      "detail": "FINAL · Dec 7, 8:00 PM CT",
-      "score": "4 – 2",
+      "match": "at SEA",
+      "detail": "NEXT · Dec 10, 8:30 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png",
       "live": false,
       "last": {
@@ -157,9 +157,9 @@
     },
     "hockey/nhl/Colorado Avalanche": {
       "record": "20-7-3",
-      "match": "at NYI",
-      "detail": "FINAL · Dec 7, 12:00 PM CT",
-      "score": "2 – 1",
+      "match": "at STL",
+      "detail": "NEXT · Dec 8, 7:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png",
       "live": false,
       "last": {
@@ -298,15 +298,21 @@
     "soccer/eng.2/Wrexham AFC": {
       "record": "6-8-5",
       "match": "vs Charlton Athletic",
-      "detail": "NEXT · Dec 8, 1:45 PM CT",
-      "score": "",
+      "detail": "LIVE · Half 2 · 76'",
+      "score": "1 – 0",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
-      "live": false,
+      "live": true,
       "next": {
-        "match": "vs Charlton Athletic",
-        "detail": "NEXT · Dec 8, 1:45 PM CT",
+        "match": "at Bolton Wanderers",
+        "detail": "NEXT · Dec 11, 2:00 PM CT",
         "score": "",
         "live": false
+      },
+      "current": {
+        "match": "vs Charlton Athletic",
+        "detail": "LIVE · Half 2 · 76'",
+        "score": "1 – 0",
+        "live": true
       }
     },
     "hockey/mens-college-hockey/North Dakota Fighting Hawks": {
