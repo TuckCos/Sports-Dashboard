@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-07T11:48:18.833874+00:00",
+  "updated_at": "2026-12-08T00:49:15.459966+00:00",
   "cash_bid_date": "2026-12-07",
   "cash_bid_source": "https://www.tronsongrain.com/cash-bids",
   "crops": {
     "wheat": {
-      "price": 6.05,
+      "price": 5.94,
       "unit": "bu",
       "source": "Tronson Grain - Doyon",
       "delivery": "Dec",
       "bid_date": "2026-12-07",
       "futures": {
-        "price": 6.45,
+        "price": 6.34,
         "contract": "Mar 27 MIAX Spring Wheat",
         "unit": "bu"
       }
     },
     "soybeans": {
-      "price": 11.84,
+      "price": 11.85,
       "unit": "bu",
       "source": "Tronson Grain - Doyon",
       "delivery": "Dec",
       "bid_date": "2026-12-07",
       "futures": {
-        "price": 12.545,
+        "price": 12.5475,
         "contract": "Jan 27 Soybeans",
         "unit": "bu"
       }
     },
     "corn": {
-      "price": 3.86,
+      "price": 3.83,
       "unit": "bu",
       "source": "Tronson Grain - Doyon",
       "delivery": "Dec",
       "bid_date": "2026-12-07",
       "futures": {
-        "price": 4.61,
+        "price": 4.5825,
         "contract": "Mar 27 Corn",
         "unit": "bu"
       }
@@ -52,35 +52,35 @@
       "price": 730.0,
       "unit": "short ton",
       "source": "FertilizerPrice.com - National Average",
-      "price_date": "2026-12-07",
+      "price_date": "2026-12-08",
       "region": "National Average"
     },
     "map": {
       "price": 1072.82,
       "unit": "short ton",
       "source": "FertilizerPrice.com - National Average",
-      "price_date": "2026-12-07",
+      "price_date": "2026-12-08",
       "region": "National Average"
     },
     "potash": {
       "price": 535.2,
       "unit": "short ton",
       "source": "FertilizerPrice.com - National Average",
-      "price_date": "2026-12-07",
+      "price_date": "2026-12-08",
       "region": "National Average"
     },
     "ams": {
       "price": 593.58,
       "unit": "short ton",
       "source": "FertilizerPrice.com - National Average",
-      "price_date": "2026-12-07",
+      "price_date": "2026-12-08",
       "region": "National Average"
     },
     "anhydrous": {
       "price": 901.13,
       "unit": "short ton",
       "source": "FertilizerPrice.com - National Average",
-      "price_date": "2026-12-07",
+      "price_date": "2026-12-08",
       "region": "National Average"
     }
   }
