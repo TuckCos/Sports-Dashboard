@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-10T09:01:59.715606+00:00",
+  "updated_at": "2026-12-11T02:32:07.627345+00:00",
   "teams": {
     "hockey/nhl/Minnesota Wild": {
       "record": "21-6-6",
       "match": "at CBJ",
-      "detail": "NEXT · Dec 10, 6:00 PM CT",
-      "score": "",
+      "detail": "LIVE · Period 3 · 05:50",
+      "score": "4 – 6",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png",
-      "live": false,
+      "live": true,
       "last": {
         "match": "vs EDM",
         "detail": "FINAL · Dec 8, 7:00 PM CT",
@@ -16,10 +16,16 @@
         "local_date": "2026-12-08"
       },
       "next": {
-        "match": "at CBJ",
-        "detail": "NEXT · Dec 10, 6:00 PM CT",
+        "match": "vs WPG",
+        "detail": "NEXT · Dec 12, 2:30 PM CT",
         "score": "",
         "live": false
+      },
+      "current": {
+        "match": "at CBJ",
+        "detail": "LIVE · Period 3 · 05:50",
+        "score": "4 – 6",
+        "live": true
       }
     },
     "hockey/nhl/Washington Capitals": {
@@ -46,15 +52,15 @@
     "football/nfl/Minnesota Vikings": {
       "record": "9-3",
       "match": "at New England Patriots",
-      "detail": "NEXT · Dec 10, 7:15 PM CT",
-      "score": "",
+      "detail": "LIVE · Quarter 2 · 0:00",
+      "score": "0 – 3",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
-      "live": false,
-      "next": {
+      "live": true,
+      "current": {
         "match": "at New England Patriots",
-        "detail": "NEXT · Dec 10, 7:15 PM CT",
-        "score": "",
-        "live": false
+        "detail": "LIVE · Quarter 2 · 0:00",
+        "score": "0 – 3",
+        "live": true
       }
     },
     "baseball/mlb/Minnesota Twins": {
@@ -81,10 +87,10 @@
     "hockey/nhl/Winnipeg Jets": {
       "record": "15-13-5",
       "match": "vs CHI",
-      "detail": "NEXT · Dec 10, 6:00 PM CT",
-      "score": "",
+      "detail": "LIVE · Period 3 · 00:19",
+      "score": "5 – 2",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png",
-      "live": false,
+      "live": true,
       "last": {
         "match": "vs PHI",
         "detail": "FINAL · Dec 8, 6:00 PM CT",
@@ -93,19 +99,25 @@
         "local_date": "2026-12-08"
       },
       "next": {
-        "match": "vs CHI",
-        "detail": "NEXT · Dec 10, 6:00 PM CT",
+        "match": "at MIN",
+        "detail": "NEXT · Dec 12, 2:30 PM CT",
         "score": "",
         "live": false
+      },
+      "current": {
+        "match": "vs CHI",
+        "detail": "LIVE · Period 3 · 00:19",
+        "score": "5 – 2",
+        "live": true
       }
     },
     "hockey/nhl/Chicago Blackhawks": {
       "record": "12-18-2",
       "match": "at WPG",
-      "detail": "NEXT · Dec 10, 6:00 PM CT",
-      "score": "",
+      "detail": "LIVE · Period 3 · 00:19",
+      "score": "2 – 5",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png",
-      "live": false,
+      "live": true,
       "last": {
         "match": "at PIT",
         "detail": "FINAL · Dec 8, 6:30 PM CT",
@@ -114,17 +126,23 @@
         "local_date": "2026-12-08"
       },
       "next": {
-        "match": "at WPG",
-        "detail": "NEXT · Dec 10, 6:00 PM CT",
+        "match": "vs UTA",
+        "detail": "NEXT · Dec 12, 6:00 PM CT",
         "score": "",
         "live": false
+      },
+      "current": {
+        "match": "at WPG",
+        "detail": "LIVE · Period 3 · 00:19",
+        "score": "2 – 5",
+        "live": true
       }
     },
     "hockey/nhl/Dallas Stars": {
       "record": "19-9-2",
-      "match": "vs TOR",
-      "detail": "FINAL · Dec 9, 6:30 PM CT",
-      "score": "3 – 0",
+      "match": "vs STL",
+      "detail": "NEXT · Dec 12, 7:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png",
       "live": false,
       "last": {
@@ -368,15 +386,21 @@
     "hockey/mens-college-hockey/Wisconsin Badgers": {
       "record": null,
       "match": "vs Omaha Mavericks",
-      "detail": "NEXT · Dec 10, 7:00 PM CT",
-      "score": "",
+      "detail": "LIVE · Period 2 · 0:00",
+      "score": "2 – 2",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png",
-      "live": false,
+      "live": true,
       "next": {
         "match": "vs Omaha Mavericks",
-        "detail": "NEXT · Dec 10, 7:00 PM CT",
+        "detail": "NEXT · Dec 11, 8:00 PM CT",
         "score": "",
         "live": false
+      },
+      "current": {
+        "match": "vs Omaha Mavericks",
+        "detail": "LIVE · Period 2 · 0:00",
+        "score": "2 – 2",
+        "live": true
       }
     },
     "hockey/mens-college-hockey/Michigan Wolverines": {
