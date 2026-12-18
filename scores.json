@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T14:57:53.195456+00:00",
+  "updated_at": "2026-12-18T19:40:06.051304+00:00",
   "teams": {
     "hockey/nhl/Minnesota Wild": {
       "record": "23-7-6",
@@ -109,10 +109,10 @@
     "hockey/nhl/Chicago Blackhawks": {
       "record": "12-20-2",
       "match": "at OTT",
-      "detail": "NEXT · Dec 18, 12:00 PM CT",
-      "score": "",
+      "detail": "LIVE · Period 2 · 06:54",
+      "score": "1 – 0",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png",
-      "live": false,
+      "live": true,
       "last": {
         "match": "vs UTA",
         "detail": "FINAL · Dec 12, 6:00 PM CT",
@@ -121,10 +121,16 @@
         "local_date": "2026-12-12"
       },
       "next": {
-        "match": "at OTT",
-        "detail": "NEXT · Dec 18, 12:00 PM CT",
+        "match": "vs OTT",
+        "detail": "NEXT · Dec 20, 7:00 AM CT",
         "score": "",
         "live": false
+      },
+      "current": {
+        "match": "at OTT",
+        "detail": "LIVE · Period 2 · 06:54",
+        "score": "1 – 0",
+        "live": true
       }
     },
     "hockey/nhl/Dallas Stars": {
