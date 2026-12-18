@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T18:26:02.543747+00:00",
+  "updated_at": "2026-12-18T22:15:15.949089+00:00",
   "cash_bid_date": "2026-12-18",
   "cash_bid_source": "https://www.tronsongrain.com/cash-bids",
   "crops": {
@@ -10,19 +10,19 @@
       "delivery": "Dec",
       "bid_date": "2026-12-18",
       "futures": {
-        "price": 6.1625,
+        "price": 6.1575,
         "contract": "Mar 27 MIAX Spring Wheat",
         "unit": "bu"
       }
     },
     "soybeans": {
-      "price": 12.08,
+      "price": 12.09,
       "unit": "bu",
       "source": "Tronson Grain - Doyon",
       "delivery": "Dec",
       "bid_date": "2026-12-18",
       "futures": {
-        "price": 12.6825,
+        "price": 12.69,
         "contract": "Mar 27 Soybeans",
         "unit": "bu"
       }
@@ -34,13 +34,13 @@
       "delivery": "Dec",
       "bid_date": "2026-12-18",
       "futures": {
-        "price": 4.41,
+        "price": 4.4125,
         "contract": "Mar 27 Corn",
         "unit": "bu"
       }
     },
     "canola": {
-      "price": 23.4,
+      "price": 23.65,
       "unit": "cwt",
       "source": "Tronson Grain - Doyon",
       "delivery": "Dec",
