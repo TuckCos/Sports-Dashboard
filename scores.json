@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-18T23:08:07.862098+00:00",
+  "updated_at": "2026-12-19T02:11:26.440781+00:00",
   "teams": {
     "hockey/nhl/Minnesota Wild": {
       "record": "23-7-6",
       "match": "vs ANA",
-      "detail": "NEXT · Dec 18, 7:00 PM CT",
-      "score": "",
+      "detail": "LIVE · Period 2 · 14:59",
+      "score": "1 – 2",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png",
-      "live": false,
+      "live": true,
       "last": {
         "match": "vs TOR",
         "detail": "FINAL · Dec 15, 7:00 PM CT",
@@ -16,10 +16,16 @@
         "local_date": "2026-12-15"
       },
       "next": {
-        "match": "vs ANA",
-        "detail": "NEXT · Dec 18, 7:00 PM CT",
+        "match": "vs MTL",
+        "detail": "NEXT · Dec 19, 6:00 PM CT",
         "score": "",
         "live": false
+      },
+      "current": {
+        "match": "vs ANA",
+        "detail": "LIVE · Period 2 · 14:59",
+        "score": "1 – 2",
+        "live": true
       }
     },
     "hockey/nhl/Washington Capitals": {
@@ -67,10 +73,10 @@
     "basketball/nba/Minnesota Timberwolves": {
       "record": "20-8",
       "match": "vs Los Angeles Lakers",
-      "detail": "NEXT · Dec 18, 7:00 PM CT",
-      "score": "",
+      "detail": "LIVE · Inning 2 · 43.1",
+      "score": "56 – 62",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
-      "live": false,
+      "live": true,
       "last": {
         "match": "vs Los Angeles Lakers",
         "detail": "FINAL · Dec 16, 8:47 PM CT",
@@ -79,10 +85,16 @@
         "local_date": "2026-12-16"
       },
       "next": {
-        "match": "vs Los Angeles Lakers",
-        "detail": "NEXT · Dec 18, 7:00 PM CT",
+        "match": "vs Phoenix Suns",
+        "detail": "NEXT · Dec 21, 7:00 PM CT",
         "score": "",
         "live": false
+      },
+      "current": {
+        "match": "vs Los Angeles Lakers",
+        "detail": "LIVE · Inning 2 · 43.1",
+        "score": "56 – 62",
+        "live": true
       }
     },
     "hockey/nhl/Winnipeg Jets": {
@@ -151,10 +163,10 @@
     "hockey/nhl/Colorado Avalanche": {
       "record": "21-9-4",
       "match": "vs CAR",
-      "detail": "NEXT · Dec 18, 8:00 PM CT",
-      "score": "",
+      "detail": "LIVE · Period 1 · 20:00",
+      "score": "0 – 0",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png",
-      "live": false,
+      "live": true,
       "last": {
         "match": "vs NYI",
         "detail": "FINAL · Dec 16, 8:00 PM CT",
@@ -163,10 +175,16 @@
         "local_date": "2026-12-16"
       },
       "next": {
-        "match": "vs CAR",
-        "detail": "NEXT · Dec 18, 8:00 PM CT",
+        "match": "vs SEA",
+        "detail": "NEXT · Dec 20, 7:00 PM CT",
         "score": "",
         "live": false
+      },
+      "current": {
+        "match": "vs CAR",
+        "detail": "LIVE · Period 1 · 20:00",
+        "score": "0 – 0",
+        "live": true
       }
     },
     "football/nfl/Green Bay Packers": {
@@ -249,10 +267,10 @@
     "basketball/nba/Boston Celtics": {
       "record": "19-8",
       "match": "vs Utah Jazz",
-      "detail": "NEXT · Dec 18, 6:30 PM CT",
-      "score": "",
+      "detail": "LIVE · Inning 3 · 6:10",
+      "score": "96 – 64",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-      "live": false,
+      "live": true,
       "last": {
         "match": "vs Washington Wizards",
         "detail": "FINAL · Dec 16, 6:00 PM CT",
@@ -261,10 +279,16 @@
         "local_date": "2026-12-16"
       },
       "next": {
-        "match": "vs Utah Jazz",
-        "detail": "NEXT · Dec 18, 6:30 PM CT",
+        "match": "vs Detroit Pistons",
+        "detail": "NEXT · Dec 20, 7:00 PM CT",
         "score": "",
         "live": false
+      },
+      "current": {
+        "match": "vs Utah Jazz",
+        "detail": "LIVE · Inning 3 · 6:10",
+        "score": "96 – 64",
+        "live": true
       }
     },
     "soccer/eng.2/Wrexham AFC": {
@@ -296,15 +320,21 @@
     "hockey/mens-college-hockey/Augustana Vikings Men’s Hockey": {
       "record": "13-2-3",
       "match": "vs Alaska Bulldogs",
-      "detail": "NEXT · Dec 18, 7:07 PM CT",
-      "score": "",
+      "detail": "LIVE · Period 2 · 10:13",
+      "score": "1 – 1",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2043.png",
-      "live": false,
+      "live": true,
       "next": {
         "match": "vs Alaska Bulldogs",
-        "detail": "NEXT · Dec 18, 7:07 PM CT",
+        "detail": "NEXT · Dec 19, 6:07 PM CT",
         "score": "",
         "live": false
+      },
+      "current": {
+        "match": "vs Alaska Bulldogs",
+        "detail": "LIVE · Period 2 · 10:13",
+        "score": "1 – 1",
+        "live": true
       }
     },
     "hockey/mens-college-hockey/Minnesota Golden Gophers": {
