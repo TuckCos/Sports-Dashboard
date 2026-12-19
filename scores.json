@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T14:02:46.036430+00:00",
+  "updated_at": "2026-12-19T18:20:30.700139+00:00",
   "teams": {
     "hockey/nhl/Minnesota Wild": {
       "record": "24-7-6",
@@ -268,15 +268,22 @@
       }
     },
     "soccer/eng.2/Wrexham AFC": {
-      "record": "7-8-6",
+      "record": "8-8-6",
       "match": "vs Queens Park Rangers",
-      "detail": "NEXT · Dec 19, 9:00 AM CT",
-      "score": "",
+      "detail": "FINAL · Dec 19, 9:00 AM CT",
+      "score": "2 – 1",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
       "live": false,
-      "next": {
+      "last": {
         "match": "vs Queens Park Rangers",
-        "detail": "NEXT · Dec 19, 9:00 AM CT",
+        "detail": "FINAL · Dec 19, 9:00 AM CT",
+        "score": "2 – 1",
+        "live": false,
+        "local_date": "2026-12-19"
+      },
+      "next": {
+        "match": "at Stoke City",
+        "detail": "NEXT · Dec 26, 9:00 AM CT",
         "score": "",
         "live": false
       }
