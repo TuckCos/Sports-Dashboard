@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-20T10:28:10.660377+00:00",
+  "updated_at": "2026-12-20T15:47:47.487354+00:00",
   "teams": {
     "hockey/nhl/Minnesota Wild": {
       "record": "24-7-7",
-      "match": "vs MTL",
-      "detail": "FINAL · Dec 19, 6:00 PM CT",
-      "score": "3 – 4",
+      "match": "vs LAK",
+      "detail": "NEXT · Dec 22, 7:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png",
       "live": false,
       "last": {
@@ -24,9 +24,9 @@
     },
     "hockey/nhl/Washington Capitals": {
       "record": "18-15-0",
-      "match": "vs STL",
-      "detail": "FINAL · Dec 19, 6:00 PM CT",
-      "score": "2 – 5",
+      "match": "at TOR",
+      "detail": "NEXT · Dec 21, 1:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png",
       "live": false,
       "last": {
@@ -88,8 +88,8 @@
     "hockey/nhl/Winnipeg Jets": {
       "record": "18-14-5",
       "match": "vs DAL",
-      "detail": "FINAL · Dec 19, 6:00 PM CT",
-      "score": "4 – 2",
+      "detail": "NEXT · Dec 20, 4:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png",
       "live": false,
       "last": {
@@ -109,10 +109,10 @@
     "hockey/nhl/Chicago Blackhawks": {
       "record": "13-20-2",
       "match": "vs OTT",
-      "detail": "NEXT · Dec 20, 7:00 AM CT",
-      "score": "",
+      "detail": "LIVE · Period 3 · 01:25",
+      "score": "2 – 4",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png",
-      "live": false,
+      "live": true,
       "last": {
         "match": "at OTT",
         "detail": "FINAL · Dec 18, 12:00 PM CT",
@@ -121,17 +121,23 @@
         "local_date": "2026-12-18"
       },
       "next": {
-        "match": "vs OTT",
-        "detail": "NEXT · Dec 20, 7:00 AM CT",
+        "match": "vs PHI",
+        "detail": "NEXT · Dec 27, 2:00 PM CT",
         "score": "",
         "live": false
+      },
+      "current": {
+        "match": "vs OTT",
+        "detail": "LIVE · Period 3 · 01:25",
+        "score": "2 – 4",
+        "live": true
       }
     },
     "hockey/nhl/Dallas Stars": {
       "record": "20-12-2",
       "match": "at WPG",
-      "detail": "FINAL · Dec 19, 6:00 PM CT",
-      "score": "2 – 4",
+      "detail": "NEXT · Dec 20, 4:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png",
       "live": false,
       "last": {
@@ -199,9 +205,9 @@
     },
     "football/nfl/Chicago Bears": {
       "record": "11-3",
-      "match": "at Buffalo Bills",
-      "detail": "FINAL · Dec 19, 7:20 PM CT",
-      "score": "28 – 34",
+      "match": "vs Green Bay Packers",
+      "detail": "NEXT · Dec 25, 12:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
       "live": false,
       "last": {
@@ -234,9 +240,9 @@
     },
     "football/nfl/Buffalo Bills": {
       "record": "12-2",
-      "match": "vs Chicago Bears",
-      "detail": "FINAL · Dec 19, 7:20 PM CT",
-      "score": "34 – 28",
+      "match": "at Denver Broncos",
+      "detail": "NEXT · Dec 25, 3:30 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
       "live": false,
       "last": {
@@ -283,9 +289,9 @@
     },
     "soccer/eng.2/Wrexham AFC": {
       "record": "8-8-6",
-      "match": "vs Queens Park Rangers",
-      "detail": "FINAL · Dec 19, 9:00 AM CT",
-      "score": "2 – 1",
+      "match": "at Stoke City",
+      "detail": "NEXT · Dec 26, 9:00 AM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
       "live": false,
       "last": {
@@ -316,11 +322,10 @@
     },
     "hockey/mens-college-hockey/Augustana Vikings Men’s Hockey": {
       "record": "15-2-3",
-      "match": "vs Alaska Bulldogs",
-      "detail": "FINAL · Dec 19, 6:07 PM CT",
-      "score": "5 – 3",
+      "match": "vs Michigan Tech",
+      "detail": "NEXT · Jan 8, 07:07 AM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2043.png",
-      "live": false,
       "last": {
         "match": "vs Alaska Bulldogs",
         "detail": "FINAL · Dec 19, 6:07 PM CT",
