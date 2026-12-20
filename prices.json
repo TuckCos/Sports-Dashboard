@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:06:24.611387+00:00",
+  "updated_at": "2026-12-20T01:49:38.219846+00:00",
   "cash_bid_date": "2026-12-18",
   "cash_bid_source": "https://www.tronsongrain.com/cash-bids",
   "crops": {
@@ -52,35 +52,35 @@
       "price": 730.0,
       "unit": "short ton",
       "source": "FertilizerPrice.com - National Average",
-      "price_date": "2026-12-19",
+      "price_date": "2026-12-20",
       "region": "National Average"
     },
     "map": {
       "price": 1065.41,
       "unit": "short ton",
       "source": "FertilizerPrice.com - National Average",
-      "price_date": "2026-12-19",
+      "price_date": "2026-12-20",
       "region": "National Average"
     },
     "potash": {
       "price": 535.2,
       "unit": "short ton",
       "source": "FertilizerPrice.com - National Average",
-      "price_date": "2026-12-19",
+      "price_date": "2026-12-20",
       "region": "National Average"
     },
     "ams": {
       "price": 591.92,
       "unit": "short ton",
       "source": "FertilizerPrice.com - National Average",
-      "price_date": "2026-12-19",
+      "price_date": "2026-12-20",
       "region": "National Average"
     },
     "anhydrous": {
       "price": 926.36,
       "unit": "short ton",
       "source": "FertilizerPrice.com - National Average",
-      "price_date": "2026-12-19",
+      "price_date": "2026-12-20",
       "region": "National Average"
     }
   }
