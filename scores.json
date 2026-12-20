@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:40:12.262695+00:00",
+  "updated_at": "2026-12-20T22:53:03.089467+00:00",
   "teams": {
     "hockey/nhl/Minnesota Wild": {
       "record": "24-7-7",
@@ -88,10 +88,10 @@
     "hockey/nhl/Winnipeg Jets": {
       "record": "18-14-5",
       "match": "vs DAL",
-      "detail": "NEXT · Dec 20, 4:00 PM CT",
-      "score": "",
+      "detail": "LIVE · Intermission after 1",
+      "score": "0 – 2",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png",
-      "live": false,
+      "live": true,
       "last": {
         "match": "vs DAL",
         "detail": "FINAL · Dec 19, 6:00 PM CT",
@@ -100,10 +100,16 @@
         "local_date": "2026-12-19"
       },
       "next": {
-        "match": "vs DAL",
-        "detail": "NEXT · Dec 20, 4:00 PM CT",
+        "match": "at NSH",
+        "detail": "NEXT · Dec 22, 7:00 PM CT",
         "score": "",
         "live": false
+      },
+      "current": {
+        "match": "vs DAL",
+        "detail": "LIVE · Intermission after 1",
+        "score": "0 – 2",
+        "live": true
       }
     },
     "hockey/nhl/Chicago Blackhawks": {
@@ -130,10 +136,10 @@
     "hockey/nhl/Dallas Stars": {
       "record": "20-12-2",
       "match": "at WPG",
-      "detail": "NEXT · Dec 20, 4:00 PM CT",
-      "score": "",
+      "detail": "LIVE · Intermission after 1",
+      "score": "2 – 0",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png",
-      "live": false,
+      "live": true,
       "last": {
         "match": "at WPG",
         "detail": "FINAL · Dec 19, 6:00 PM CT",
@@ -142,10 +148,16 @@
         "local_date": "2026-12-19"
       },
       "next": {
-        "match": "at WPG",
-        "detail": "NEXT · Dec 20, 4:00 PM CT",
+        "match": "vs CGY",
+        "detail": "NEXT · Dec 22, 7:00 PM CT",
         "score": "",
         "live": false
+      },
+      "current": {
+        "match": "at WPG",
+        "detail": "LIVE · Intermission after 1",
+        "score": "2 – 0",
+        "live": true
       }
     },
     "hockey/nhl/Colorado Avalanche": {
@@ -170,23 +182,24 @@
       }
     },
     "football/nfl/Green Bay Packers": {
-      "record": "7-6",
+      "record": "8-6",
       "match": "vs Miami Dolphins",
-      "detail": "LIVE · Quarter 2 · 0:00",
-      "score": "14 – 7",
+      "detail": "FINAL · Dec 20, 12:00 PM CT",
+      "score": "28 – 7",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-      "live": true,
+      "live": false,
+      "last": {
+        "match": "vs Miami Dolphins",
+        "detail": "FINAL · Dec 20, 12:00 PM CT",
+        "score": "28 – 7",
+        "live": false,
+        "local_date": "2026-12-20"
+      },
       "next": {
         "match": "at Chicago Bears",
         "detail": "NEXT · Dec 25, 12:00 PM CT",
         "score": "",
         "live": false
-      },
-      "current": {
-        "match": "vs Miami Dolphins",
-        "detail": "LIVE · Quarter 2 · 0:00",
-        "score": "14 – 7",
-        "live": true
       }
     },
     "football/nfl/Detroit Lions": {
