@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T00:37:38.341247+00:00",
+  "updated_at": "2026-12-22T07:04:11.352449+00:00",
   "teams": {
     "hockey/nhl/Minnesota Wild": {
       "record": "24-7-7",
@@ -72,15 +72,22 @@
       "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/min.png"
     },
     "basketball/nba/Minnesota Timberwolves": {
-      "record": "20-9",
+      "record": "20-10",
       "match": "vs Phoenix Suns",
-      "detail": "NEXT · Dec 21, 7:00 PM CT",
-      "score": "",
+      "detail": "FINAL · Dec 21, 7:00 PM CT",
+      "score": "113 – 119",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
       "live": false,
-      "next": {
+      "last": {
         "match": "vs Phoenix Suns",
-        "detail": "NEXT · Dec 21, 7:00 PM CT",
+        "detail": "FINAL · Dec 21, 7:00 PM CT",
+        "score": "113 – 119",
+        "live": false,
+        "local_date": "2026-12-21"
+      },
+      "next": {
+        "match": "at Milwaukee Bucks",
+        "detail": "NEXT · Dec 23, 7:00 PM CT",
         "score": "",
         "live": false
       }
@@ -218,13 +225,6 @@
       "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
       "live": false,
-      "last": {
-        "match": "at Buffalo Bills",
-        "detail": "FINAL · Dec 19, 7:20 PM CT",
-        "score": "28 – 34",
-        "live": false,
-        "local_date": "2026-12-19"
-      },
       "next": {
         "match": "vs Green Bay Packers",
         "detail": "NEXT · Dec 25, 12:00 PM CT",
@@ -233,15 +233,22 @@
       }
     },
     "football/nfl/Kansas City Chiefs": {
-      "record": "9-4",
+      "record": "9-5",
       "match": "vs New England Patriots",
-      "detail": "NEXT · Dec 21, 7:15 PM CT",
-      "score": "",
+      "detail": "FINAL · Dec 21, 7:15 PM CT",
+      "score": "20 – 23",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
       "live": false,
-      "next": {
+      "last": {
         "match": "vs New England Patriots",
-        "detail": "NEXT · Dec 21, 7:15 PM CT",
+        "detail": "FINAL · Dec 21, 7:15 PM CT",
+        "score": "20 – 23",
+        "live": false,
+        "local_date": "2026-12-21"
+      },
+      "next": {
+        "match": "vs San Francisco 49ers",
+        "detail": "NEXT · Dec 27, 3:25 PM CT",
         "score": "",
         "live": false
       }
@@ -253,13 +260,6 @@
       "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
       "live": false,
-      "last": {
-        "match": "vs Chicago Bears",
-        "detail": "FINAL · Dec 19, 7:20 PM CT",
-        "score": "34 – 28",
-        "live": false,
-        "local_date": "2026-12-19"
-      },
       "next": {
         "match": "at Denver Broncos",
         "detail": "NEXT · Dec 25, 3:30 PM CT",
@@ -302,13 +302,6 @@
       "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
       "live": false,
-      "last": {
-        "match": "vs Queens Park Rangers",
-        "detail": "FINAL · Dec 19, 9:00 AM CT",
-        "score": "2 – 1",
-        "live": false,
-        "local_date": "2026-12-19"
-      },
       "next": {
         "match": "at Stoke City",
         "detail": "NEXT · Dec 26, 9:00 AM CT",
@@ -334,13 +327,6 @@
       "detail": "NEXT · Jan 8, 07:07 AM CT",
       "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2043.png",
-      "last": {
-        "match": "vs Alaska Bulldogs",
-        "detail": "FINAL · Dec 19, 6:07 PM CT",
-        "score": "5 – 3",
-        "live": false,
-        "local_date": "2026-12-19"
-      },
       "next": {
         "match": "vs Michigan Tech",
         "detail": "NEXT · Jan 8, 07:07 AM CT",
