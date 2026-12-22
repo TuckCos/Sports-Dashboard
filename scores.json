@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T18:08:19.143376+00:00",
+  "updated_at": "2026-12-22T00:37:38.341247+00:00",
   "teams": {
     "hockey/nhl/Minnesota Wild": {
       "record": "24-7-7",
@@ -23,22 +23,22 @@
       }
     },
     "hockey/nhl/Washington Capitals": {
-      "record": "18-15-0",
+      "record": "19-15-0",
       "match": "at TOR",
-      "detail": "NEXT · Dec 21, 1:00 PM CT",
-      "score": "",
+      "detail": "FINAL · Dec 21, 1:00 PM CT",
+      "score": "3 – 0",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png",
       "live": false,
       "last": {
-        "match": "vs STL",
-        "detail": "FINAL · Dec 19, 6:00 PM CT",
-        "score": "2 – 5",
+        "match": "at TOR",
+        "detail": "FINAL · Dec 21, 1:00 PM CT",
+        "score": "3 – 0",
         "live": false,
-        "local_date": "2026-12-19"
+        "local_date": "2026-12-21"
       },
       "next": {
-        "match": "at TOR",
-        "detail": "NEXT · Dec 21, 1:00 PM CT",
+        "match": "vs CBJ",
+        "detail": "NEXT · Dec 26, 7:00 PM CT",
         "score": "",
         "live": false
       }
