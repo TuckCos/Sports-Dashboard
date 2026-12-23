@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-23T06:47:50.278895+00:00",
+  "updated_at": "2026-12-23T14:27:50.560246+00:00",
   "teams": {
     "hockey/nhl/Minnesota Wild": {
       "record": "24-8-7",
-      "match": "vs LAK",
-      "detail": "FINAL · Dec 22, 7:00 PM CT",
-      "score": "3 – 9",
+      "match": "vs WPG",
+      "detail": "NEXT · Dec 26, 6:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png",
       "live": false,
       "last": {
@@ -87,9 +87,9 @@
     },
     "hockey/nhl/Winnipeg Jets": {
       "record": "19-15-5",
-      "match": "at NSH",
-      "detail": "FINAL · Dec 22, 7:00 PM CT",
-      "score": "3 – 2",
+      "match": "at MIN",
+      "detail": "NEXT · Dec 26, 6:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png",
       "live": false,
       "last": {
@@ -129,9 +129,9 @@
     },
     "hockey/nhl/Dallas Stars": {
       "record": "22-12-2",
-      "match": "vs CGY",
-      "detail": "FINAL · Dec 22, 7:00 PM CT",
-      "score": "5 – 2",
+      "match": "at MTL",
+      "detail": "NEXT · Dec 27, 6:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png",
       "live": false,
       "last": {
