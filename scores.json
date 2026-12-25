@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T14:14:01.439620+00:00",
+  "updated_at": "2026-12-25T19:56:52.122281+00:00",
   "teams": {
     "hockey/nhl/Minnesota Wild": {
       "record": "24-8-7",
@@ -172,15 +172,15 @@
     "football/nfl/Green Bay Packers": {
       "record": "8-6",
       "match": "at Chicago Bears",
-      "detail": "NEXT · Dec 25, 12:00 PM CT",
-      "score": "",
+      "detail": "LIVE · Quarter 3 · 6:55",
+      "score": "10 – 10",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-      "live": false,
-      "next": {
+      "live": true,
+      "current": {
         "match": "at Chicago Bears",
-        "detail": "NEXT · Dec 25, 12:00 PM CT",
-        "score": "",
-        "live": false
+        "detail": "LIVE · Quarter 3 · 6:55",
+        "score": "10 – 10",
+        "live": true
       }
     },
     "football/nfl/Detroit Lions": {
@@ -200,15 +200,15 @@
     "football/nfl/Chicago Bears": {
       "record": "11-3",
       "match": "vs Green Bay Packers",
-      "detail": "NEXT · Dec 25, 12:00 PM CT",
-      "score": "",
+      "detail": "LIVE · Quarter 3 · 6:55",
+      "score": "10 – 10",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-      "live": false,
-      "next": {
+      "live": true,
+      "current": {
         "match": "vs Green Bay Packers",
-        "detail": "NEXT · Dec 25, 12:00 PM CT",
-        "score": "",
-        "live": false
+        "detail": "LIVE · Quarter 3 · 6:55",
+        "score": "10 – 10",
+        "live": true
       }
     },
     "football/nfl/Kansas City Chiefs": {
@@ -249,10 +249,10 @@
     "basketball/nba/Boston Celtics": {
       "record": "22-8",
       "match": "vs Miami Heat",
-      "detail": "NEXT · Dec 25, 1:30 PM CT",
-      "score": "",
+      "detail": "LIVE · Inning 1 · 6:46",
+      "score": "14 – 7",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-      "live": false,
+      "live": true,
       "last": {
         "match": "vs Portland Trail Blazers",
         "detail": "FINAL · Dec 23, 6:30 PM CT",
@@ -261,10 +261,16 @@
         "local_date": "2026-12-23"
       },
       "next": {
-        "match": "vs Miami Heat",
-        "detail": "NEXT · Dec 25, 1:30 PM CT",
+        "match": "vs Cleveland Cavaliers",
+        "detail": "NEXT · Dec 28, 7:00 PM CT",
         "score": "",
         "live": false
+      },
+      "current": {
+        "match": "vs Miami Heat",
+        "detail": "LIVE · Inning 1 · 6:46",
+        "score": "14 – 7",
+        "live": true
       }
     },
     "soccer/eng.2/Wrexham AFC": {
