@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T00:14:01.185089+00:00",
+  "updated_at": "2026-12-25T06:27:55.238793+00:00",
   "teams": {
     "hockey/nhl/Minnesota Wild": {
       "record": "24-8-7",
@@ -309,23 +309,16 @@
     },
     "hockey/mens-college-hockey/Minnesota Golden Gophers": {
       "record": null,
-      "match": "at Michigan State Spartans",
-      "detail": "LIVE · Period 3 · 13:12",
-      "score": "3 – 1",
+      "match": "vs Bemidji State Beavers",
+      "detail": "NEXT · Jan 2, 2:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2802.png",
-      "last": {
-        "match": "at Michigan State Spartans",
-        "detail": "FINAL · Dec 11, 6:00 PM CT",
-        "score": "2 – 3",
-        "live": false,
-        "local_date": "2026-12-11"
-      },
-      "live": true,
-      "current": {
-        "match": "at Michigan State Spartans",
-        "detail": "LIVE · Period 3 · 13:12",
-        "score": "3 – 1",
-        "live": true
+      "live": false,
+      "next": {
+        "match": "vs Bemidji State Beavers",
+        "detail": "NEXT · Jan 2, 2:00 PM CT",
+        "score": "",
+        "live": false
       }
     },
     "hockey/mens-college-hockey/Denver Pioneers": {
@@ -437,18 +430,17 @@
     },
     "hockey/mens-college-hockey/Bemidji State Beavers": {
       "record": null,
-      "match": "at St. Cloud State Huskies",
-      "detail": "FINAL · Dec 16, 7:00 PM CT",
-      "score": "2 – 2",
+      "match": "at Minnesota Golden Gophers",
+      "detail": "NEXT · Jan 2, 2:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/132.png",
-      "last": {
-        "match": "at St. Cloud State Huskies",
-        "detail": "FINAL · Dec 16, 7:00 PM CT",
-        "score": "2 – 2",
-        "live": false,
-        "local_date": "2026-12-16"
-      },
-      "live": false
+      "live": false,
+      "next": {
+        "match": "at Minnesota Golden Gophers",
+        "detail": "NEXT · Jan 2, 2:00 PM CT",
+        "score": "",
+        "live": false
+      }
     }
   }
 }
