@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T19:56:52.122281+00:00",
+  "updated_at": "2026-12-25T23:51:32.041070+00:00",
   "teams": {
     "hockey/nhl/Minnesota Wild": {
       "record": "24-8-7",
@@ -170,17 +170,18 @@
       }
     },
     "football/nfl/Green Bay Packers": {
-      "record": "8-6",
+      "record": "8-7",
       "match": "at Chicago Bears",
-      "detail": "LIVE · Quarter 3 · 6:55",
-      "score": "10 – 10",
+      "detail": "FINAL · Dec 25, 12:00 PM CT",
+      "score": "19 – 21",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-      "live": true,
-      "current": {
+      "live": false,
+      "last": {
         "match": "at Chicago Bears",
-        "detail": "LIVE · Quarter 3 · 6:55",
-        "score": "10 – 10",
-        "live": true
+        "detail": "FINAL · Dec 25, 12:00 PM CT",
+        "score": "19 – 21",
+        "live": false,
+        "local_date": "2026-12-25"
       }
     },
     "football/nfl/Detroit Lions": {
@@ -198,17 +199,18 @@
       }
     },
     "football/nfl/Chicago Bears": {
-      "record": "11-3",
+      "record": "12-3",
       "match": "vs Green Bay Packers",
-      "detail": "LIVE · Quarter 3 · 6:55",
-      "score": "10 – 10",
+      "detail": "FINAL · Dec 25, 12:00 PM CT",
+      "score": "21 – 19",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-      "live": true,
-      "current": {
+      "live": false,
+      "last": {
         "match": "vs Green Bay Packers",
-        "detail": "LIVE · Quarter 3 · 6:55",
-        "score": "10 – 10",
-        "live": true
+        "detail": "FINAL · Dec 25, 12:00 PM CT",
+        "score": "21 – 19",
+        "live": false,
+        "local_date": "2026-12-25"
       }
     },
     "football/nfl/Kansas City Chiefs": {
@@ -228,15 +230,15 @@
     "football/nfl/Buffalo Bills": {
       "record": "12-2",
       "match": "at Denver Broncos",
-      "detail": "NEXT · Dec 25, 3:30 PM CT",
-      "score": "",
+      "detail": "LIVE · Quarter 3 · 0:00",
+      "score": "10 – 9",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
-      "live": false,
-      "next": {
+      "live": true,
+      "current": {
         "match": "at Denver Broncos",
-        "detail": "NEXT · Dec 25, 3:30 PM CT",
-        "score": "",
-        "live": false
+        "detail": "LIVE · Quarter 3 · 0:00",
+        "score": "10 – 9",
+        "live": true
       }
     },
     "baseball/mlb/New York Yankees": {
@@ -247,30 +249,24 @@
       "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/nyy.png"
     },
     "basketball/nba/Boston Celtics": {
-      "record": "22-8",
+      "record": "23-8",
       "match": "vs Miami Heat",
-      "detail": "LIVE · Inning 1 · 6:46",
-      "score": "14 – 7",
+      "detail": "FINAL · Dec 25, 1:30 PM CT",
+      "score": "131 – 85",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-      "live": true,
+      "live": false,
       "last": {
-        "match": "vs Portland Trail Blazers",
-        "detail": "FINAL · Dec 23, 6:30 PM CT",
-        "score": "107 – 104",
+        "match": "vs Miami Heat",
+        "detail": "FINAL · Dec 25, 1:30 PM CT",
+        "score": "131 – 85",
         "live": false,
-        "local_date": "2026-12-23"
+        "local_date": "2026-12-25"
       },
       "next": {
         "match": "vs Cleveland Cavaliers",
         "detail": "NEXT · Dec 28, 7:00 PM CT",
         "score": "",
         "live": false
-      },
-      "current": {
-        "match": "vs Miami Heat",
-        "detail": "LIVE · Inning 1 · 6:46",
-        "score": "14 – 7",
-        "live": true
       }
     },
     "soccer/eng.2/Wrexham AFC": {
