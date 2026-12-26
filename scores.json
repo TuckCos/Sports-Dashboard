@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T04:30:19.887000+00:00",
+  "updated_at": "2026-12-26T11:14:31.323862+00:00",
   "teams": {
     "hockey/nhl/Minnesota Wild": {
       "record": "24-8-7",
@@ -211,6 +211,12 @@
         "score": "21 – 19",
         "live": false,
         "local_date": "2026-12-25"
+      },
+      "next": {
+        "match": "vs Detroit Lions",
+        "detail": "NEXT · Jan 3, 3:25 PM CT",
+        "score": "",
+        "live": false
       }
     },
     "football/nfl/Kansas City Chiefs": {
@@ -240,6 +246,12 @@
         "score": "24 – 20",
         "live": false,
         "local_date": "2026-12-25"
+      },
+      "next": {
+        "match": "at Miami Dolphins",
+        "detail": "NEXT · Jan 3, 12:00 PM CT",
+        "score": "",
+        "live": false
       }
     },
     "baseball/mlb/New York Yankees": {
