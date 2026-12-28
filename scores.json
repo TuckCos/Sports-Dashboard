@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-28T09:57:39.915916+00:00",
+  "updated_at": "2026-12-28T20:43:57.023996+00:00",
   "teams": {
     "hockey/nhl/Minnesota Wild": {
       "record": "24-9-7",
       "match": "vs VGK",
-      "detail": "NEXT · Dec 28, 1:00 PM CT",
-      "score": "",
+      "detail": "LIVE · Period 2 · 00:27",
+      "score": "3 – 1",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png",
-      "live": false,
+      "live": true,
       "last": {
         "match": "vs WPG",
         "detail": "FINAL · Dec 26, 6:00 PM CT",
@@ -16,10 +16,16 @@
         "local_date": "2026-12-26"
       },
       "next": {
-        "match": "vs VGK",
-        "detail": "NEXT · Dec 28, 1:00 PM CT",
+        "match": "at PIT",
+        "detail": "NEXT · Jan 1, 5:00 PM CT",
         "score": "",
         "live": false
+      },
+      "current": {
+        "match": "vs VGK",
+        "detail": "LIVE · Period 2 · 00:27",
+        "score": "3 – 1",
+        "live": true
       }
     },
     "hockey/nhl/Washington Capitals": {
@@ -73,9 +79,9 @@
     },
     "basketball/nba/Minnesota Timberwolves": {
       "record": "21-12",
-      "match": "at Golden State Warriors",
-      "detail": "FINAL · Dec 27, 7:30 PM CT",
-      "score": "104 – 105",
+      "match": "at Denver Nuggets",
+      "detail": "NEXT · Dec 28, 9:30 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
       "live": false,
       "last": {
@@ -115,9 +121,9 @@
     },
     "hockey/nhl/Chicago Blackhawks": {
       "record": "14-21-2",
-      "match": "vs PHI",
-      "detail": "FINAL · Dec 27, 2:00 PM CT",
-      "score": "3 – 1",
+      "match": "vs VGK",
+      "detail": "NEXT · Dec 29, 7:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png",
       "live": false,
       "last": {
@@ -136,9 +142,9 @@
     },
     "hockey/nhl/Dallas Stars": {
       "record": "22-12-3",
-      "match": "at MTL",
-      "detail": "FINAL · Dec 27, 6:00 PM CT",
-      "score": "2 – 3",
+      "match": "at OTT",
+      "detail": "NEXT · Dec 29, 6:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png",
       "live": false,
       "last": {
@@ -157,9 +163,9 @@
     },
     "hockey/nhl/Colorado Avalanche": {
       "record": "22-10-5",
-      "match": "at ANA",
-      "detail": "FINAL · Dec 27, 7:00 PM CT",
-      "score": "3 – 4",
+      "match": "vs STL",
+      "detail": "NEXT · Dec 29, 8:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png",
       "live": false,
       "last": {
@@ -220,9 +226,9 @@
     },
     "football/nfl/Kansas City Chiefs": {
       "record": "10-5",
-      "match": "vs San Francisco 49ers",
-      "detail": "FINAL · Dec 27, 3:25 PM CT",
-      "score": "20 – 9",
+      "match": "at Los Angeles Chargers",
+      "detail": "NEXT · Jan 2, 7:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
       "live": false,
       "last": {
