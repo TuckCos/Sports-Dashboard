@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-29T11:21:59.763718+00:00",
+  "updated_at": "2026-12-29T18:59:34.450212+00:00",
   "teams": {
     "hockey/nhl/Minnesota Wild": {
       "record": "25-9-7",
-      "match": "vs VGK",
-      "detail": "FINAL · Dec 28, 1:00 PM CT",
-      "score": "4 – 3",
+      "match": "at PIT",
+      "detail": "NEXT · Jan 1, 5:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png",
       "live": false,
       "last": {
@@ -24,9 +24,9 @@
     },
     "hockey/nhl/Washington Capitals": {
       "record": "21-15-0",
-      "match": "vs EDM",
-      "detail": "FINAL · Dec 28, 6:00 PM CT",
-      "score": "4 – 2",
+      "match": "at NYI",
+      "detail": "NEXT · Dec 30, 3:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png",
       "live": false,
       "last": {
@@ -66,9 +66,9 @@
     },
     "basketball/nba/Minnesota Timberwolves": {
       "record": "22-12",
-      "match": "at Denver Nuggets",
-      "detail": "FINAL · Dec 28, 9:30 PM CT",
-      "score": "113 – 101",
+      "match": "vs Denver Nuggets",
+      "detail": "NEXT · Dec 31, 3:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
       "live": false,
       "last": {
@@ -87,9 +87,9 @@
     },
     "hockey/nhl/Winnipeg Jets": {
       "record": "20-16-5",
-      "match": "vs SJS",
-      "detail": "FINAL · Dec 28, 6:00 PM CT",
-      "score": "0 – 5",
+      "match": "at CGY",
+      "detail": "NEXT · Dec 31, 7:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png",
       "live": false,
       "last": {
@@ -185,9 +185,9 @@
     },
     "football/nfl/Detroit Lions": {
       "record": "12-3",
-      "match": "vs New York Giants",
-      "detail": "FINAL · Dec 28, 7:15 PM CT",
-      "score": "17 – 10",
+      "match": "at Chicago Bears",
+      "detail": "NEXT · Jan 3, 3:25 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
       "live": false,
       "last": {
@@ -262,9 +262,9 @@
     },
     "basketball/nba/Boston Celtics": {
       "record": "24-8",
-      "match": "vs Cleveland Cavaliers",
-      "detail": "FINAL · Dec 28, 7:00 PM CT",
-      "score": "134 – 120",
+      "match": "at Chicago Bulls",
+      "detail": "NEXT · Dec 30, 7:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
       "live": false,
       "last": {
@@ -284,15 +284,21 @@
     "soccer/eng.2/Wrexham AFC": {
       "record": "9-8-6",
       "match": "vs Blackburn Rovers",
-      "detail": "NEXT · Dec 29, 12:00 PM CT",
-      "score": "",
+      "detail": "LIVE · Half 1 · 45'+1'",
+      "score": "0 – 0",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
-      "live": false,
+      "live": true,
       "next": {
-        "match": "vs Blackburn Rovers",
-        "detail": "NEXT · Dec 29, 12:00 PM CT",
+        "match": "vs Bolton Wanderers",
+        "detail": "NEXT · Jan 1, 9:00 AM CT",
         "score": "",
         "live": false
+      },
+      "current": {
+        "match": "vs Blackburn Rovers",
+        "detail": "LIVE · Half 1 · 45'+1'",
+        "score": "0 – 0",
+        "live": true
       }
     },
     "hockey/mens-college-hockey/North Dakota Fighting Hawks": {
