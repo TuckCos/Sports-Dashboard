@@ -1,50 +1,44 @@
 {
-  "updated_at": "2026-12-28T20:43:57.023996+00:00",
+  "updated_at": "2026-12-29T03:16:48.956164+00:00",
   "teams": {
     "hockey/nhl/Minnesota Wild": {
-      "record": "24-9-7",
+      "record": "25-9-7",
       "match": "vs VGK",
-      "detail": "LIVE · Period 2 · 00:27",
-      "score": "3 – 1",
+      "detail": "FINAL · Dec 28, 1:00 PM CT",
+      "score": "4 – 3",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png",
-      "live": true,
+      "live": false,
       "last": {
-        "match": "vs WPG",
-        "detail": "FINAL · Dec 26, 6:00 PM CT",
-        "score": "2 – 3",
+        "match": "vs VGK",
+        "detail": "FINAL · Dec 28, 1:00 PM CT",
+        "score": "4 – 3",
         "live": false,
-        "local_date": "2026-12-26"
+        "local_date": "2026-12-28"
       },
       "next": {
         "match": "at PIT",
         "detail": "NEXT · Jan 1, 5:00 PM CT",
         "score": "",
         "live": false
-      },
-      "current": {
-        "match": "vs VGK",
-        "detail": "LIVE · Period 2 · 00:27",
-        "score": "3 – 1",
-        "live": true
       }
     },
     "hockey/nhl/Washington Capitals": {
-      "record": "20-15-0",
+      "record": "21-15-0",
       "match": "vs EDM",
-      "detail": "NEXT · Dec 28, 6:00 PM CT",
-      "score": "",
+      "detail": "FINAL · Dec 28, 6:00 PM CT",
+      "score": "4 – 2",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png",
       "live": false,
       "last": {
-        "match": "vs CBJ",
-        "detail": "FINAL · Dec 26, 7:00 PM CT",
-        "score": "6 – 4",
+        "match": "vs EDM",
+        "detail": "FINAL · Dec 28, 6:00 PM CT",
+        "score": "4 – 2",
         "live": false,
-        "local_date": "2026-12-26"
+        "local_date": "2026-12-28"
       },
       "next": {
-        "match": "vs EDM",
-        "detail": "NEXT · Dec 28, 6:00 PM CT",
+        "match": "at NYI",
+        "detail": "NEXT · Dec 30, 3:00 PM CT",
         "score": "",
         "live": false
       }
@@ -99,22 +93,22 @@
       }
     },
     "hockey/nhl/Winnipeg Jets": {
-      "record": "20-15-5",
+      "record": "20-16-5",
       "match": "vs SJS",
-      "detail": "NEXT · Dec 28, 6:00 PM CT",
-      "score": "",
+      "detail": "FINAL · Dec 28, 6:00 PM CT",
+      "score": "0 – 5",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png",
       "live": false,
       "last": {
-        "match": "at MIN",
-        "detail": "FINAL · Dec 26, 6:00 PM CT",
-        "score": "3 – 2",
+        "match": "vs SJS",
+        "detail": "FINAL · Dec 28, 6:00 PM CT",
+        "score": "0 – 5",
         "live": false,
-        "local_date": "2026-12-26"
+        "local_date": "2026-12-28"
       },
       "next": {
-        "match": "vs SJS",
-        "detail": "NEXT · Dec 28, 6:00 PM CT",
+        "match": "at CGY",
+        "detail": "NEXT · Dec 31, 7:00 PM CT",
         "score": "",
         "live": false
       }
@@ -199,15 +193,21 @@
     "football/nfl/Detroit Lions": {
       "record": "11-3",
       "match": "vs New York Giants",
-      "detail": "NEXT · Dec 28, 7:15 PM CT",
-      "score": "",
+      "detail": "LIVE · Quarter 3 · 5:34",
+      "score": "14 – 0",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-      "live": false,
+      "live": true,
       "next": {
-        "match": "vs New York Giants",
-        "detail": "NEXT · Dec 28, 7:15 PM CT",
+        "match": "at Chicago Bears",
+        "detail": "NEXT · Jan 3, 3:25 PM CT",
         "score": "",
         "live": false
+      },
+      "current": {
+        "match": "vs New York Giants",
+        "detail": "LIVE · Quarter 3 · 5:34",
+        "score": "14 – 0",
+        "live": true
       }
     },
     "football/nfl/Chicago Bears": {
@@ -269,15 +269,21 @@
     "basketball/nba/Boston Celtics": {
       "record": "23-8",
       "match": "vs Cleveland Cavaliers",
-      "detail": "NEXT · Dec 28, 7:00 PM CT",
-      "score": "",
+      "detail": "LIVE · Inning 4 · 8:10",
+      "score": "109 – 100",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-      "live": false,
+      "live": true,
       "next": {
-        "match": "vs Cleveland Cavaliers",
-        "detail": "NEXT · Dec 28, 7:00 PM CT",
+        "match": "at Chicago Bulls",
+        "detail": "NEXT · Dec 30, 7:00 PM CT",
         "score": "",
         "live": false
+      },
+      "current": {
+        "match": "vs Cleveland Cavaliers",
+        "detail": "LIVE · Inning 4 · 8:10",
+        "score": "109 – 100",
+        "live": true
       }
     },
     "soccer/eng.2/Wrexham AFC": {
