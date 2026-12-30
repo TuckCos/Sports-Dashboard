@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T07:06:00.468511+00:00",
+  "updated_at": "2026-12-30T15:04:14.712982+00:00",
   "teams": {
     "hockey/nhl/Minnesota Wild": {
       "record": "25-9-7",
@@ -108,9 +108,9 @@
     },
     "hockey/nhl/Chicago Blackhawks": {
       "record": "14-22-2",
-      "match": "vs VGK",
-      "detail": "FINAL · Dec 29, 7:00 PM CT",
-      "score": "2 – 5",
+      "match": "vs BOS",
+      "detail": "NEXT · Jan 1, 2:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png",
       "live": false,
       "last": {
@@ -129,9 +129,9 @@
     },
     "hockey/nhl/Dallas Stars": {
       "record": "22-13-3",
-      "match": "at OTT",
-      "detail": "FINAL · Dec 29, 6:00 PM CT",
-      "score": "2 – 5",
+      "match": "vs NYR",
+      "detail": "NEXT · Dec 31, 8:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png",
       "live": false,
       "last": {
@@ -150,9 +150,9 @@
     },
     "hockey/nhl/Colorado Avalanche": {
       "record": "23-10-5",
-      "match": "vs STL",
-      "detail": "FINAL · Dec 29, 8:00 PM CT",
-      "score": "5 – 3",
+      "match": "at UTA",
+      "detail": "NEXT · Dec 31, 5:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png",
       "live": false,
       "last": {
@@ -276,9 +276,9 @@
     },
     "soccer/eng.2/Wrexham AFC": {
       "record": "9-8-7",
-      "match": "vs Blackburn Rovers",
-      "detail": "FINAL · Dec 29, 12:00 PM CT",
-      "score": "0 – 1",
+      "match": "vs Bolton Wanderers",
+      "detail": "NEXT · Jan 1, 9:00 AM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
       "live": false,
       "last": {
@@ -386,9 +386,9 @@
     },
     "hockey/mens-college-hockey/Wisconsin Badgers": {
       "record": null,
-      "match": "vs Northern Michigan Wildcats",
-      "detail": "FINAL · Dec 29, 7:30 PM CT",
-      "score": "1 – 2",
+      "match": "vs Massachusetts Minutemen",
+      "detail": "NEXT · Dec 30, 7:30 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png",
       "live": false,
       "last": {
@@ -407,9 +407,9 @@
     },
     "hockey/mens-college-hockey/Michigan Wolverines": {
       "record": null,
-      "match": "vs Lindenwood Lions",
-      "detail": "FINAL · Dec 29, 6:00 PM CT",
-      "score": "3 – 1",
+      "match": "vs Western Michigan Broncos",
+      "detail": "NEXT · Dec 30, 6:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
       "live": false,
       "last": {
