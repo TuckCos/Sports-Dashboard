@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T00:26:24.609276+00:00",
+  "updated_at": "2026-12-30T07:06:00.468511+00:00",
   "teams": {
     "hockey/nhl/Minnesota Wild": {
       "record": "25-9-7",
@@ -107,70 +107,64 @@
       }
     },
     "hockey/nhl/Chicago Blackhawks": {
-      "record": "14-21-2",
+      "record": "14-22-2",
       "match": "vs VGK",
-      "detail": "NEXT · Dec 29, 7:00 PM CT",
-      "score": "",
+      "detail": "FINAL · Dec 29, 7:00 PM CT",
+      "score": "2 – 5",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png",
       "live": false,
       "last": {
-        "match": "vs PHI",
-        "detail": "FINAL · Dec 27, 2:00 PM CT",
-        "score": "3 – 1",
+        "match": "vs VGK",
+        "detail": "FINAL · Dec 29, 7:00 PM CT",
+        "score": "2 – 5",
         "live": false,
-        "local_date": "2026-12-27"
+        "local_date": "2026-12-29"
       },
       "next": {
-        "match": "vs VGK",
-        "detail": "NEXT · Dec 29, 7:00 PM CT",
+        "match": "vs BOS",
+        "detail": "NEXT · Jan 1, 2:00 PM CT",
         "score": "",
         "live": false
       }
     },
     "hockey/nhl/Dallas Stars": {
-      "record": "22-12-3",
+      "record": "22-13-3",
       "match": "at OTT",
-      "detail": "LIVE · Period 1 · 10:23",
-      "score": "0 – 3",
+      "detail": "FINAL · Dec 29, 6:00 PM CT",
+      "score": "2 – 5",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png",
-      "live": true,
+      "live": false,
       "last": {
-        "match": "at MTL",
-        "detail": "FINAL · Dec 27, 6:00 PM CT",
-        "score": "2 – 3",
+        "match": "at OTT",
+        "detail": "FINAL · Dec 29, 6:00 PM CT",
+        "score": "2 – 5",
         "live": false,
-        "local_date": "2026-12-27"
+        "local_date": "2026-12-29"
       },
       "next": {
         "match": "vs NYR",
         "detail": "NEXT · Dec 31, 8:00 PM CT",
         "score": "",
         "live": false
-      },
-      "current": {
-        "match": "at OTT",
-        "detail": "LIVE · Period 1 · 10:23",
-        "score": "0 – 3",
-        "live": true
       }
     },
     "hockey/nhl/Colorado Avalanche": {
-      "record": "22-10-5",
+      "record": "23-10-5",
       "match": "vs STL",
-      "detail": "NEXT · Dec 29, 8:00 PM CT",
-      "score": "",
+      "detail": "FINAL · Dec 29, 8:00 PM CT",
+      "score": "5 – 3",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png",
       "live": false,
       "last": {
-        "match": "at ANA",
-        "detail": "FINAL · Dec 27, 7:00 PM CT",
-        "score": "3 – 4",
+        "match": "vs STL",
+        "detail": "FINAL · Dec 29, 8:00 PM CT",
+        "score": "5 – 3",
         "live": false,
-        "local_date": "2026-12-27"
+        "local_date": "2026-12-29"
       },
       "next": {
-        "match": "vs STL",
-        "detail": "NEXT · Dec 29, 8:00 PM CT",
+        "match": "at UTA",
+        "detail": "NEXT · Dec 31, 5:00 PM CT",
         "score": "",
         "live": false
       }
@@ -231,13 +225,6 @@
       "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
       "live": false,
-      "last": {
-        "match": "vs San Francisco 49ers",
-        "detail": "FINAL · Dec 27, 3:25 PM CT",
-        "score": "20 – 9",
-        "live": false,
-        "local_date": "2026-12-27"
-      },
       "next": {
         "match": "at Los Angeles Chargers",
         "detail": "NEXT · Jan 2, 7:00 PM CT",
@@ -400,13 +387,20 @@
     "hockey/mens-college-hockey/Wisconsin Badgers": {
       "record": null,
       "match": "vs Northern Michigan Wildcats",
-      "detail": "NEXT · Dec 29, 7:30 PM CT",
-      "score": "",
+      "detail": "FINAL · Dec 29, 7:30 PM CT",
+      "score": "1 – 2",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png",
       "live": false,
-      "next": {
+      "last": {
         "match": "vs Northern Michigan Wildcats",
-        "detail": "NEXT · Dec 29, 7:30 PM CT",
+        "detail": "FINAL · Dec 29, 7:30 PM CT",
+        "score": "1 – 2",
+        "live": false,
+        "local_date": "2026-12-29"
+      },
+      "next": {
+        "match": "vs Massachusetts Minutemen",
+        "detail": "NEXT · Dec 30, 7:30 PM CT",
         "score": "",
         "live": false
       }
@@ -414,15 +408,22 @@
     "hockey/mens-college-hockey/Michigan Wolverines": {
       "record": null,
       "match": "vs Lindenwood Lions",
-      "detail": "LIVE · Period 1 · 10:45",
-      "score": "1 – 0",
+      "detail": "FINAL · Dec 29, 6:00 PM CT",
+      "score": "3 – 1",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
-      "live": true,
-      "current": {
+      "live": false,
+      "last": {
         "match": "vs Lindenwood Lions",
-        "detail": "LIVE · Period 1 · 10:45",
-        "score": "1 – 0",
-        "live": true
+        "detail": "FINAL · Dec 29, 6:00 PM CT",
+        "score": "3 – 1",
+        "live": false,
+        "local_date": "2026-12-29"
+      },
+      "next": {
+        "match": "vs Western Michigan Broncos",
+        "detail": "NEXT · Dec 30, 6:00 PM CT",
+        "score": "",
+        "live": false
       }
     },
     "hockey/mens-college-hockey/Boston University Terriers": {
