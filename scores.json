@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T18:59:34.450212+00:00",
+  "updated_at": "2026-12-30T00:26:24.609276+00:00",
   "teams": {
     "hockey/nhl/Minnesota Wild": {
       "record": "25-9-7",
@@ -130,10 +130,10 @@
     "hockey/nhl/Dallas Stars": {
       "record": "22-12-3",
       "match": "at OTT",
-      "detail": "NEXT · Dec 29, 6:00 PM CT",
-      "score": "",
+      "detail": "LIVE · Period 1 · 10:23",
+      "score": "0 – 3",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png",
-      "live": false,
+      "live": true,
       "last": {
         "match": "at MTL",
         "detail": "FINAL · Dec 27, 6:00 PM CT",
@@ -142,10 +142,16 @@
         "local_date": "2026-12-27"
       },
       "next": {
-        "match": "at OTT",
-        "detail": "NEXT · Dec 29, 6:00 PM CT",
+        "match": "vs NYR",
+        "detail": "NEXT · Dec 31, 8:00 PM CT",
         "score": "",
         "live": false
+      },
+      "current": {
+        "match": "at OTT",
+        "detail": "LIVE · Period 1 · 10:23",
+        "score": "0 – 3",
+        "live": true
       }
     },
     "hockey/nhl/Colorado Avalanche": {
@@ -282,23 +288,24 @@
       }
     },
     "soccer/eng.2/Wrexham AFC": {
-      "record": "9-8-6",
+      "record": "9-8-7",
       "match": "vs Blackburn Rovers",
-      "detail": "LIVE · Half 1 · 45'+1'",
-      "score": "0 – 0",
+      "detail": "FINAL · Dec 29, 12:00 PM CT",
+      "score": "0 – 1",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
-      "live": true,
+      "live": false,
+      "last": {
+        "match": "vs Blackburn Rovers",
+        "detail": "FINAL · Dec 29, 12:00 PM CT",
+        "score": "0 – 1",
+        "live": false,
+        "local_date": "2026-12-29"
+      },
       "next": {
         "match": "vs Bolton Wanderers",
         "detail": "NEXT · Jan 1, 9:00 AM CT",
         "score": "",
         "live": false
-      },
-      "current": {
-        "match": "vs Blackburn Rovers",
-        "detail": "LIVE · Half 1 · 45'+1'",
-        "score": "0 – 0",
-        "live": true
       }
     },
     "hockey/mens-college-hockey/North Dakota Fighting Hawks": {
@@ -407,15 +414,15 @@
     "hockey/mens-college-hockey/Michigan Wolverines": {
       "record": null,
       "match": "vs Lindenwood Lions",
-      "detail": "NEXT · Dec 29, 6:00 PM CT",
-      "score": "",
+      "detail": "LIVE · Period 1 · 10:45",
+      "score": "1 – 0",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
-      "live": false,
-      "next": {
+      "live": true,
+      "current": {
         "match": "vs Lindenwood Lions",
-        "detail": "NEXT · Dec 29, 6:00 PM CT",
-        "score": "",
-        "live": false
+        "detail": "LIVE · Period 1 · 10:45",
+        "score": "1 – 0",
+        "live": true
       }
     },
     "hockey/mens-college-hockey/Boston University Terriers": {
