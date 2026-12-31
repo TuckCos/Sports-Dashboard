@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T08:39:58.571896+00:00",
+  "updated_at": "2026-12-31T16:47:51.377377+00:00",
   "teams": {
     "hockey/nhl/Minnesota Wild": {
       "record": "25-9-7",
@@ -24,9 +24,9 @@
     },
     "hockey/nhl/Washington Capitals": {
       "record": "22-15-0",
-      "match": "at NYI",
-      "detail": "FINAL · Dec 30, 3:00 PM CT",
-      "score": "4 – 2",
+      "match": "at CBJ",
+      "detail": "NEXT · Dec 31, 1:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png",
       "live": false,
       "last": {
@@ -241,9 +241,9 @@
     },
     "basketball/nba/Boston Celtics": {
       "record": "25-8",
-      "match": "at Chicago Bulls",
-      "detail": "FINAL · Dec 30, 7:00 PM CT",
-      "score": "115 – 100",
+      "match": "at Utah Jazz",
+      "detail": "NEXT · Jan 1, 8:30 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
       "live": false,
       "last": {
@@ -367,9 +367,9 @@
     },
     "hockey/mens-college-hockey/Wisconsin Badgers": {
       "record": null,
-      "match": "vs Massachusetts Minutemen",
-      "detail": "FINAL · Dec 30, 7:30 PM CT",
-      "score": "6 – 1",
+      "match": "vs Michigan State Spartans",
+      "detail": "NEXT · Jan 8, 7:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png",
       "live": false,
       "last": {
@@ -388,9 +388,9 @@
     },
     "hockey/mens-college-hockey/Michigan Wolverines": {
       "record": null,
-      "match": "vs Western Michigan Broncos",
-      "detail": "FINAL · Dec 30, 6:00 PM CT",
-      "score": "3 – 2",
+      "match": "at Wisconsin Badgers",
+      "detail": "NEXT · Jan 8, 7:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
       "live": false,
       "last": {
