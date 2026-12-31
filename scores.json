@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T16:47:51.377377+00:00",
+  "updated_at": "2026-12-31T22:22:05.136064+00:00",
   "teams": {
     "hockey/nhl/Minnesota Wild": {
       "record": "25-9-7",
@@ -23,22 +23,22 @@
       }
     },
     "hockey/nhl/Washington Capitals": {
-      "record": "22-15-0",
+      "record": "23-15-0",
       "match": "at CBJ",
-      "detail": "NEXT · Dec 31, 1:00 PM CT",
-      "score": "",
+      "detail": "FINAL · Dec 31, 1:00 PM CT",
+      "score": "8 – 3",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png",
       "live": false,
       "last": {
-        "match": "at NYI",
-        "detail": "FINAL · Dec 30, 3:00 PM CT",
-        "score": "4 – 2",
+        "match": "at CBJ",
+        "detail": "FINAL · Dec 31, 1:00 PM CT",
+        "score": "8 – 3",
         "live": false,
-        "local_date": "2026-12-30"
+        "local_date": "2026-12-31"
       },
       "next": {
-        "match": "at CBJ",
-        "detail": "NEXT · Dec 31, 1:00 PM CT",
+        "match": "vs OTT",
+        "detail": "NEXT · Jan 2, 6:00 PM CT",
         "score": "",
         "live": false
       }
@@ -67,15 +67,21 @@
     "basketball/nba/Minnesota Timberwolves": {
       "record": "22-12",
       "match": "vs Denver Nuggets",
-      "detail": "NEXT · Dec 31, 3:00 PM CT",
-      "score": "",
+      "detail": "LIVE · Inning 2 · 0.0",
+      "score": "53 – 53",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
-      "live": false,
+      "live": true,
       "next": {
-        "match": "vs Denver Nuggets",
-        "detail": "NEXT · Dec 31, 3:00 PM CT",
+        "match": "at Indiana Pacers",
+        "detail": "NEXT · Jan 2, 6:00 PM CT",
         "score": "",
         "live": false
+      },
+      "current": {
+        "match": "vs Denver Nuggets",
+        "detail": "LIVE · Inning 2 · 0.0",
+        "score": "53 – 53",
+        "live": true
       }
     },
     "hockey/nhl/Winnipeg Jets": {
