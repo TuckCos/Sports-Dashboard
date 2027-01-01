@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T03:00:16.368132+00:00",
+  "updated_at": "2027-01-01T10:55:05.564933+00:00",
   "teams": {
     "hockey/nhl/Minnesota Wild": {
       "record": "25-9-7",
@@ -86,30 +86,24 @@
       }
     },
     "hockey/nhl/Winnipeg Jets": {
-      "record": "20-16-5",
+      "record": "20-17-5",
       "match": "at CGY",
-      "detail": "LIVE · Intermission after 2",
-      "score": "0 – 3",
+      "detail": "FINAL · Dec 31, 7:00 PM CT",
+      "score": "2 – 5",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png",
-      "live": true,
+      "live": false,
       "last": {
-        "match": "vs SJS",
-        "detail": "FINAL · Dec 28, 6:00 PM CT",
-        "score": "0 – 5",
+        "match": "at CGY",
+        "detail": "FINAL · Dec 31, 7:00 PM CT",
+        "score": "2 – 5",
         "live": false,
-        "local_date": "2026-12-28"
+        "local_date": "2026-12-31"
       },
       "next": {
         "match": "vs CGY",
         "detail": "NEXT · Jan 2, 6:00 PM CT",
         "score": "",
         "live": false
-      },
-      "current": {
-        "match": "at CGY",
-        "detail": "LIVE · Intermission after 2",
-        "score": "0 – 3",
-        "live": true
       }
     },
     "hockey/nhl/Chicago Blackhawks": {
@@ -134,30 +128,24 @@
       }
     },
     "hockey/nhl/Dallas Stars": {
-      "record": "22-13-3",
+      "record": "22-14-3",
       "match": "vs NYR",
-      "detail": "LIVE · Intermission after 1",
-      "score": "1 – 2",
+      "detail": "FINAL · Dec 31, 8:00 PM CT",
+      "score": "4 – 5",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png",
-      "live": true,
+      "live": false,
       "last": {
-        "match": "at OTT",
-        "detail": "FINAL · Dec 29, 6:00 PM CT",
-        "score": "2 – 5",
+        "match": "vs NYR",
+        "detail": "FINAL · Dec 31, 8:00 PM CT",
+        "score": "4 – 5",
         "live": false,
-        "local_date": "2026-12-29"
+        "local_date": "2026-12-31"
       },
       "next": {
         "match": "vs CHI",
         "detail": "NEXT · Jan 2, 7:00 PM CT",
         "score": "",
         "live": false
-      },
-      "current": {
-        "match": "vs NYR",
-        "detail": "LIVE · Intermission after 1",
-        "score": "1 – 2",
-        "live": true
       }
     },
     "hockey/nhl/Colorado Avalanche": {
@@ -286,13 +274,6 @@
       "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
       "live": false,
-      "last": {
-        "match": "vs Blackburn Rovers",
-        "detail": "FINAL · Dec 29, 12:00 PM CT",
-        "score": "0 – 1",
-        "live": false,
-        "local_date": "2026-12-29"
-      },
       "next": {
         "match": "vs Bolton Wanderers",
         "detail": "NEXT · Jan 1, 9:00 AM CT",
@@ -442,17 +423,10 @@
     },
     "hockey/mens-college-hockey/Boston College Eagles": {
       "record": null,
-      "match": "at UMass Lowell  River Hawks",
-      "detail": "FINAL · Dec 5, 5:00 PM CT",
-      "score": "8 – 2",
+      "match": "vs Stonehill Stonehill",
+      "detail": "FINAL · Jan 9, 6:00 PM CT",
+      "score": "0 – 0",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/103.png",
-      "last": {
-        "match": "at UMass Lowell  River Hawks",
-        "detail": "FINAL · Dec 5, 5:00 PM CT",
-        "score": "8 – 2",
-        "live": false,
-        "local_date": "2026-12-05"
-      },
       "live": false
     },
     "hockey/mens-college-hockey/Bemidji State Beavers": {
