@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T10:55:05.564933+00:00",
+  "updated_at": "2027-01-01T18:47:43.819735+00:00",
   "teams": {
     "hockey/nhl/Minnesota Wild": {
       "record": "25-9-7",
@@ -24,9 +24,9 @@
     },
     "hockey/nhl/Washington Capitals": {
       "record": "23-15-0",
-      "match": "at CBJ",
-      "detail": "FINAL · Dec 31, 1:00 PM CT",
-      "score": "8 – 3",
+      "match": "vs OTT",
+      "detail": "NEXT · Jan 2, 6:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png",
       "live": false,
       "last": {
@@ -66,9 +66,9 @@
     },
     "basketball/nba/Minnesota Timberwolves": {
       "record": "22-13",
-      "match": "vs Denver Nuggets",
-      "detail": "FINAL · Dec 31, 3:00 PM CT",
-      "score": "114 – 123",
+      "match": "at Indiana Pacers",
+      "detail": "NEXT · Jan 2, 6:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
       "live": false,
       "last": {
@@ -87,9 +87,9 @@
     },
     "hockey/nhl/Winnipeg Jets": {
       "record": "20-17-5",
-      "match": "at CGY",
-      "detail": "FINAL · Dec 31, 7:00 PM CT",
-      "score": "2 – 5",
+      "match": "vs CGY",
+      "detail": "NEXT · Jan 2, 6:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png",
       "live": false,
       "last": {
@@ -129,9 +129,9 @@
     },
     "hockey/nhl/Dallas Stars": {
       "record": "22-14-3",
-      "match": "vs NYR",
-      "detail": "FINAL · Dec 31, 8:00 PM CT",
-      "score": "4 – 5",
+      "match": "vs CHI",
+      "detail": "NEXT · Jan 2, 7:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png",
       "live": false,
       "last": {
@@ -150,9 +150,9 @@
     },
     "hockey/nhl/Colorado Avalanche": {
       "record": "23-11-5",
-      "match": "at UTA",
-      "detail": "FINAL · Dec 31, 5:00 PM CT",
-      "score": "1 – 2",
+      "match": "at VGK",
+      "detail": "NEXT · Jan 2, 9:00 PM CT",
+      "score": "",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png",
       "live": false,
       "last": {
@@ -268,17 +268,18 @@
       }
     },
     "soccer/eng.2/Wrexham AFC": {
-      "record": "9-8-7",
+      "record": "9-8-8",
       "match": "vs Bolton Wanderers",
-      "detail": "NEXT · Jan 1, 9:00 AM CT",
-      "score": "",
+      "detail": "FINAL · Jan 1, 9:00 AM CT",
+      "score": "1 – 2",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
       "live": false,
-      "next": {
+      "last": {
         "match": "vs Bolton Wanderers",
-        "detail": "NEXT · Jan 1, 9:00 AM CT",
-        "score": "",
-        "live": false
+        "detail": "FINAL · Jan 1, 9:00 AM CT",
+        "score": "1 – 2",
+        "live": false,
+        "local_date": "2027-01-01"
       }
     },
     "hockey/mens-college-hockey/North Dakota Fighting Hawks": {
